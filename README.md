@@ -1,7 +1,7 @@
 
 <h1 align="center"> Job Readiness Assessment Tool</h1>
 
-<h3 align="center">Can Assist - University of Victoria <br>Kaan Balseven</h3>
+<h3 align="center">Can Assist - University of Victoria <br><br>Kaan Balseven</h3>
 <br>
 <h4 align="center">Recommendation Document<br>Version 1.0</h4>
 <h4 align="center">March 24, 2025</h4>

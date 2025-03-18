@@ -28,4 +28,13 @@ Document History<br>
 | 1.0 | 2025-03-20 | Kaan | Initial Drafting |
 | 1.1 | 2025-03-24 | Kaan | Complete Recommendation Report |
 
-
+<br>
+<h3>1. Product Overview</h3>
+<p> An organization wants to increase their successful matching during their hiring process. </p>
+  
+   - **Enchance Recruitment Quality:** Identify suitable candidates efficiently by assessing their readiness in alignment with job requirements
+   - **Alignment with Organizational Goals:** Scoring candidates who match the skillset, attitudes, and work ethics. 
+   - **Fairness:** Ensure consistency and fairness in hiring, legal or ethical risks associated with subjective assessments.
+   - **Resource Optimization:** Optimize hiring processes by focusing resources on candidates who show higher potential and readiness.
+     
+<p>With this tool, organizations can easily identify candidates who are the best fit for the role by objectively assessing their skills, attitudes, and readiness. This project aims to help optimize recruitment, ensures fair and unbiased hiring decisions, and aligns new hires with company goals. Ultimately, the tool saves time and resources, hoping to lead to better employee engagement and lower turnover.</p>

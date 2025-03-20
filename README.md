@@ -4,7 +4,7 @@
 <h3 align="center">Can Assist - University of Victoria <br><br>Kaan Balseven</h3>
 <br>
 <h4 align="center">Recommendation Document<br>Version 1.0</h4>
-<h4 align="center">March 24, 2025</h4>
+<h4 align="center">March 20, 2025</h4>
 
 <br>
 <h3>Table of Contents</h3>
@@ -26,15 +26,58 @@ Document History<br>
 | **Version** | **When** | **Who** | **What** |
 | ----------- | -------- | ------- | -------- |
 | 1.0 | 2025-03-20 | Kaan | Initial Drafting |
-| 1.1 | 2025-03-24 | Kaan | Complete Recommendation Report |
+
 
 <br>
 <h3>1. Product Overview</h3>
-<p> An organization wants to increase their successful matching during their hiring process. </p>
-  
-   - **Enchance Recruitment Quality:** Identify suitable candidates efficiently by assessing their readiness in alignment with job requirements
-   - **Alignment with Organizational Goals:** Scoring candidates who match the skillset, attitudes, and work ethics. 
-   - **Fairness:** Ensure consistency and fairness in hiring, legal or ethical risks associated with subjective assessments.
+<p> The product aims to assess individuals on Job Readiness, which is based on pre-determined values and vision. </p>
+    
+   - **Enchance Matching Quality:** Identify suitable candidates efficiently by assessing their readiness in alignment with job requirements
+   - **Alignment with Organizational and Industry Goals:** Scoring candidates who match the skillset, attitudes, and work ethics. 
+   - **Fairness:** Ensuring implementing consistent and objective evaluation methods to minimize biases associated with subjective judgments. ​
    - **Resource Optimization:** Optimize hiring processes by focusing resources on candidates who show higher potential and readiness.
      
-<p>With this tool, organizations can easily identify candidates who are the best fit for the role by objectively assessing their skills, attitudes, and readiness. This project aims to help optimize recruitment, ensures fair and unbiased hiring decisions, and aligns new hires with company goals. Ultimately, the tool saves time and resources, hoping to lead to better employee engagement and lower turnover.</p>
+<p>With this tool, identifying candidates who are the best fit for the role by objectively assessing their skills, attitudes, and readiness. This project aims to help optimize recruitment, ensures fair and unbiased hiring decisions, and aligns new hires with company goals. Ultimately, the tool saves time and resources, hoping to lead to better employee engagement and lower turnover.</p>
+
+
+<br>
+<h3>2. Project Objectives</h3>
+<p>The product should meet the following objectives to effectively assess individuals :</p>
+
+   - Evaluate Candidate Preparedness
+      - [1] research
+   - Identify Development Needs of Candidate
+      - 
+   - Ensure Objective Evaluation
+      - [2]
+   - Legal and Data Protection Compliance
+      - [3]
+
+
+<p>Key features required to meet these objectives include:</p>
+
+<h4>Dashboard for Candidate Insights</h4>
+<p>
+  
+</p>
+
+<h4>SOFT SKILLS, TECH SKILLS, BEHAVIORAL, MEMORISING, ETC, [4] RESEARCH</h4>
+<p>
+  
+</p>
+
+<h4>Follow WR Conceptual Foundations [5] </h4>
+<p>
+  
+</p>
+
+<h4>Adaptive Assessment Engine [Optional] </h4>
+<p>
+  The application must utilize artificial intelligence to dynamically adjust the difficulty and relevance of assessment questions based on the user's responses. This ensures a personalized evaluation experience that accurately reflects an individual's job readiness by focusing on their unique strengths and areas for improvement.
+</p>
+
+<br>
+
+
+
+

@@ -45,36 +45,45 @@ Document History<br>
 <p>The product should meet the following objectives to effectively assess individuals :</p>
 
    - Evaluate Candidate Preparedness
-      - [1] research
+      -  Develop a comprehensive assessment tool that evaluates candidates' cognitive, intrapersonal, and interpersonal competencies to ensure alignment with job requirements and organizational culture [1].
    - Identify Development Needs of Candidate
-      - 
-   - Ensure Objective Evaluation
-      - [2]
+      -  Implement an assessment system to identify candidates' development needs by evaluating their cognitive, interpersonal, and intrapersonal competencies; facilitating targeted training and professional growth.
    - Legal and Data Protection Compliance
-      - [3]
+      - Comply with British Columbia Laws, PIPA.
 
 
 <p>Key features required to meet these objectives include:</p>
-
 <h4>Dashboard for Candidate Insights</h4>
+
 <p>
-  
+  Present data in a straightforward manner to ensure quick comprehension, placing summary metrics , facilitating a flow of information. 
 </p>
 
-<h4>SOFT SKILLS, TECH SKILLS, BEHAVIORAL, MEMORISING, ETC, [4] RESEARCH</h4>
+
+<h4>Assessing Competency, Cultural Fit, Adaptability, Compliance, Soft Skills, and Technical Proficiencies</h4>
+
+
+<h4>Follow WR Conceptual Foundations  </h4>
+
+
 <p>
-  
+  Foundations Criterias: Self-Development, Critical Thinking, Equity & Inclusion, Leadership, Professionalism, Teamwork, Technology
+
+    // Image // 
+
+
+    //Description of Image// [1]
 </p>
 
-<h4>Follow WR Conceptual Foundations [5] </h4>
-<p>
-  
-</p>
+
 
 <h4>Adaptive Assessment Engine [Optional] </h4>
+
+
 <p>
   The application must utilize artificial intelligence to dynamically adjust the difficulty and relevance of assessment questions based on the user's responses. This ensures a personalized evaluation experience that accurately reflects an individual's job readiness by focusing on their unique strengths and areas for improvement.
 </p>
+
 
 <br>
 

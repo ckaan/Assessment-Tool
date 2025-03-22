@@ -70,8 +70,12 @@ Document History<br>
 <p>
   Foundations Criterias: Self-Development, Critical Thinking, Equity & Inclusion, Leadership, Professionalism, Teamwork, Technology
 
-    // Image // 
+   <div align="center">
+  <img src="figures/foundationdiagram.jpg" alt="foundation-diagram">
+</div>
+<div align="center">
 
+</div>
 
     //Description of Image// [1]
 </p>
@@ -189,3 +193,12 @@ As an assessment tool, event-based analytics may not be essential unless the too
 [6]     Mixpanel, “What App Analytics Can Tell You About Your Product That Web Analytics Can’t,” Mixpanel Blog, 2024. [Online]. Available: https://mixpanel.com/blog/what-app-analytics-can-tell-you-about-your-product-that-web-analytics-cant/
 
 </p>
+
+
+
+
+ 
+
+
+
+

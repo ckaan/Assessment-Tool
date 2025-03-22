@@ -62,7 +62,7 @@ Document History<br>
 
 <h4>2.2 Assessing Competency, Cultural Fit, Adaptability, Compliance, Soft Skills, and Technical Proficiencies</h4>
 
-<p>     </p>
+<p>   -------------------------------  </p>
 
 <h4>2.3 Follow WR Conceptual Foundations  </h4>
 

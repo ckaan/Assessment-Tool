@@ -126,9 +126,9 @@ Document History<br>
 
 <h4>4.2 Application VS Web Analytics </h4>
 <p>
-  - Web Analytics: Enables website owners to track metrics like unique visitors, page views, and user demographics, providing insights into the number of visits per page and overall site traffic [6]. ​
+- Web Analytics: Enables website owners to track metrics like unique visitors, page views, and user demographics, providing insights into the number of visits per page and overall site traffic [6]. ​
 
-  - App Analytics: Emphasizes event-based data, capturing specific user actions such as button clicks or feature usage, providing deeper insights into user behavior within the application.
+- App Analytics: Emphasizes event-based data, capturing specific user actions such as button clicks or feature usage, providing deeper insights into user behavior within the application [6].
 
 As an assessment tool, event-based analytics may not be essential unless the tool is publicly accessible; SEO would be more valuable for increasing visibility, while event-based tracking becomes useful if access is invite-only and user engagement needs optimization.
 </p>

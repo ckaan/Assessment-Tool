@@ -173,4 +173,19 @@ As an assessment tool, event-based analytics may not be essential unless the too
 
 <br>
 
+<h3>11 References </h3>
+<p>
 
+[1]     J. S. Caballero and A. Walker, “Employability, work readiness and the role of higher education,” Studies in Higher Education, vol. 49, no. 1, 2024. [Online]. Available: https://www.tandfonline.com/doi/full/10.1080/07294360.2024.2366322
+
+[2]     REDF, “Job Readiness Assessment Tool,” REDF Workshop, 2024. [Online]. Available: https://redfworkshop.org/resource/job-readiness-assessment-tool/
+
+[3]     CareerForceMN, “Employment Readiness Assessment,” CareerForce, 2024. [Online]. Available: https://www.careerforcemn.com/employment-readiness/take
+
+[4]     Gallup, “CliftonStrengths for Individuals,” Gallup, 2024. [Online]. Available: https://www.gallup.com/cliftonstrengths/en/home.aspx
+
+[5]     Povio, “Pros and Cons of Responsive Web Apps vs Native Mobile Apps,” Povio Blog, 2024. [Online]. Available: https://povio.com/blog/pros-and-cons-of-responsive-web-apps-vs-native-mobile-apps
+
+[6]     Mixpanel, “What App Analytics Can Tell You About Your Product That Web Analytics Can’t,” Mixpanel Blog, 2024. [Online]. Available: https://mixpanel.com/blog/what-app-analytics-can-tell-you-about-your-product-that-web-analytics-cant/
+
+</p>

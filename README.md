@@ -62,6 +62,7 @@ Document History<br>
 
 <h4>2.2 Assessing Competency, Cultural Fit, Adaptability, Compliance, Soft Skills, and Technical Proficiencies</h4>
 
+<p>     </p>
 
 <h4>2.3 Follow WR Conceptual Foundations  </h4>
 
@@ -86,6 +87,26 @@ Document History<br>
 
 
 <br>
+
+<br>
+<h3>3. Current Design(s)</h3>
+
+<h4>3.1 REDF's Job Readiness Assessment Tool [2] </h4>
+<p>There are two main factors:</p>
+    - Supervisors evaluate employees on various performance standards using a 1 to 4 scale (1=Unsatisfactory, 4=Exemplary)
+    - There are five personal readiness standards on the test; an employer must meet all of them to be considered for the position
+
+<h4>3.2 CareerForce's Employment Readiness Assessment [3] </h4>
+<p>
+    - Assessment consists of 13 questions, which are classified as "About You", "Computer and Basic Skills", "Job Search Skills", "Process"
+    - Participants selects the statements that best represent their situation and receive recommendations to enchance job reaadiness.
+</p>
+
+<h4>3.3 Gallup's CliftonStrengths Assessment [4] </h4>
+<p>
+    - Assessment consists of 177 parired statements, requiring participants to choose which best describes them, completed in 30 mins.
+    - Assessment is classified in four different categories: Executing, Influencing, Relationship Building, Strategic Thinking
+</p>
 
 
 

@@ -53,17 +53,17 @@ Document History<br>
 
 
 <p>Key features required to meet these objectives include:</p>
-<h4>Dashboard for Candidate Insights</h4>
+<h4>2.1 Dashboard for Candidate Insights</h4>
 
 <p>
   Present data in a straightforward manner to ensure quick comprehension, placing summary metrics , facilitating a flow of information. 
 </p>
 
 
-<h4>Assessing Competency, Cultural Fit, Adaptability, Compliance, Soft Skills, and Technical Proficiencies</h4>
+<h4>2.2 Assessing Competency, Cultural Fit, Adaptability, Compliance, Soft Skills, and Technical Proficiencies</h4>
 
 
-<h4>Follow WR Conceptual Foundations  </h4>
+<h4>2.3 Follow WR Conceptual Foundations  </h4>
 
 
 <p>
@@ -77,7 +77,7 @@ Document History<br>
 
 
 
-<h4>Adaptive Assessment Engine [Optional] </h4>
+<h4>2.4 Adaptive Assessment Engine [Optional] </h4>
 
 
 <p>

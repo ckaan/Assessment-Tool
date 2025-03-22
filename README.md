@@ -119,14 +119,18 @@ Document History<br>
 
 <br>
 <h3>4. Operating System</h3>
-<h4>4.1 Application VS Web Development Cost</h4>
+<h4>4.1 Application VS Web Development Cost </h4>
 <p>
-    
+    Web apps are generally more cost-effective than mobile apps, as they only need to be developed once to run across all platforms, making them ideal for limited budgets [5].
 </p>
 
-<h4>4.1 Application VS Web Analytics</h4>
+<h4>4.2 Application VS Web Analytics </h4>
 <p>
-    
+ - Web Analytics: Enables website owners to track metrics like unique visitors, page views, and user demographics, providing insights into the number of visits per page and overall site traffic [6]. ​
+
+ - App Analytics: Emphasizes event-based data, capturing specific user actions such as button clicks or feature usage, providing deeper insights into user behavior within the application.
+
+As an assessment tool, event-based analytics may not be essential unless the tool is publicly accessible; SEO would be more valuable for increasing visibility, while event-based tracking becomes useful if access is invite-only and user engagement needs optimization.
 </p>
 
 <h4>4.3 Front-End </h4>

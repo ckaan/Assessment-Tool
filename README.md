@@ -114,3 +114,59 @@ Document History<br>
 
 
 
+
+
+
+<br>
+<h3>4. Operating System</h3>
+<h4>4.1 Application VS Web Development Cost</h4>
+<p>
+    
+</p>
+
+<h4>4.1 Application VS Web Analytics</h4>
+<p>
+    
+</p>
+
+<h4>4.3 Front-End </h4>
+<p>
+    
+</p>
+
+<h4>4.4 Back-End</h4>
+<p>
+    
+</p>
+
+<h4>4.5 Data Protection</h4>
+<p>
+    
+</p>
+
+
+
+
+<h3>5 Hosting Options </h3>
+
+<h4>5.1 Wordpress </h4>
+<p>
+    
+</p>
+
+<h4>5.2 Cloud Server Provider</h4>
+<p>
+    
+</p>
+
+
+<h4>5.3 PaaS </h4>
+<p>
+    
+</p>
+
+
+
+<br>
+
+

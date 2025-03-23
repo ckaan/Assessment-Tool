@@ -90,7 +90,7 @@ This diagram represents a conceptual model of Work Readiness (WR), which is in t
     Role: Prepares individuals through cirriculum, traning, and skill development.
     As an example, Douglas College's learning objectives for the WR are the following:
     <br>
-    --------------------------------------------------------------------------  [add reference]
+    --------------------------------------------------------------------------  [add reference]   <br>
         Identify barriers to communication and use strategies to overcome barriers.  <br>
         Display/use effective communications.  <br>
         Engage in active listening.  <br>

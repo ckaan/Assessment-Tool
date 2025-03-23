@@ -231,14 +231,14 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 <h4>6.1 </h4>
 <p>
-    The product is intended to be used by two user types:
-    1) Organization: They will have the authority to see the results
-        -Career Services, Academic Advisors
-        -Employers and HR Professionals
-        -Educational Institutions 
-    2) Assess Takers: They will complete assessments to evaluate their preparedness for the workplace and the result is shown by organization's permission
-        -Employee
-        -University Student 
+    The product is intended to be used by two user types: <br>
+    1) Organization: They will have the authority to see the results <br>
+        -Career Services, Academic Advisors <br>
+        -Employers and HR Professionals <br>
+        -Educational Institutions  <br>
+    2) Assess Takers: They will complete assessments to evaluate their preparedness for the workplace and the result is shown by organization's permission <br>
+        -Employee <br>
+        -University Student  <br>
 </p>
 
 

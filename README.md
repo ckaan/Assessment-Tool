@@ -153,9 +153,9 @@ Django is a secure, scalable, and developer-friendly Python framework. Dyjongo s
 
 <h4>4.5 Data Protection</h4>
 <p>
-    Two items:
-   1) Dyjongo built in tools, features, and ORM will be used. 
-   2) SQL will be used in a safely manner to avoid security issues. 
+    Two items:<br>
+   1) Dyjongo built in tools, features, and ORM will be used. <br>
+   2) SQL will be used in a safely manner to avoid security issues. <br>
     
 </p>
 
@@ -184,6 +184,122 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 
 <br>
+
+
+
+
+
+
+
+
+
+
+<h3>6 Intended Users of System</h3>
+
+<h4>6.1 </h4>
+<p>
+    
+
+</p>
+
+
+
+
+
+<br>
+
+
+
+
+
+
+
+
+
+<h3>7 Known Interactions Within or Outside the Client Organization</h3>
+
+<h4>7.1 </h4>
+<p>
+    
+
+</p>
+
+
+
+
+
+<br>
+
+
+
+
+
+
+
+
+
+<h3>8 Known Constraints to Development</h3>
+
+<h4>8.1 </h4>
+<p>
+    
+
+</p>
+
+
+
+
+
+<br>
+
+
+
+
+
+
+<h3>9 Privacy and Security/h3>
+
+<h4>9.1 </h4>
+<p>
+    
+
+</p>
+
+
+
+
+
+
+
+
+
+<br>
+
+
+
+<h3>10 Accessibility and Design Elements</h3>
+
+<h4>10.1 </h4>
+<p>
+    
+
+</p>
+
+
+
+
+
+<br>
+
+
+
+
+
+
+
+
+
+
 
 <h3>11 References </h3>
 <p>

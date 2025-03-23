@@ -257,7 +257,7 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 
 
-<h3>9 Privacy and Security/h3>
+<h3>9 Privacy and Security</h3>
 
 <h4>9.1 </h4>
 <p>

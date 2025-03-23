@@ -231,8 +231,14 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 <h4>6.1 </h4>
 <p>
-    
-
+    The product is intended to be used by two user types:
+    1) Organization: They will have the authority to see the results
+        -Career Services, Academic Advisors
+        -Employers and HR Professionals
+        -Educational Institutions 
+    2) Assess Takers: They will complete assessments to evaluate their preparedness for the workplace and the result is shown by organization's permission
+        -Employee
+        -University Student 
 </p>
 
 
@@ -251,10 +257,19 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 <h3>7 Known Interactions Within or Outside the Client Organization</h3>
 
-<h4>7.1 </h4>
+<h4>7.1 Internal Interactions </h4>
 <p>
+Organization will manage the assessment process, track student progress, and grand access to assess takers to see the result for feedback purposes.
     
+</p>
 
+
+<h4>7.2 External Interactions </h3>
+
+<p>
+Assessment Takers (students, workers) will access the platform through a secure link or login, complete the questionnaire, and receive immediate or follow-up feedback.
+
+Organization may grand permission-based access to reveal results or insights to guide hiring and training decisions.
 </p>
 
 

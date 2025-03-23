@@ -175,7 +175,7 @@ Cost: Pay-as-you-go pricing
 
 <h4>5.2 PaaS </h4>
 <p>
-    PaaS options like Heroku and PythonAnywhere simplify the deployment process by handling the server-side setup for you. You can focus on building your application, push your code, and let the platform manage the hosting, scaling, and basic infrastructure. This approach is ideal for smaller projects or developers who prefer to avoid server administration.
+    PaaS options like Heroku and PythonAnywhere let you focus on building your application, push your code, and platform manages the hosting, scaling, and basic infrastructure. This approach avoids server administration.
 
 Cost: Free tiers available; plans start around $5–$10 per month.
 

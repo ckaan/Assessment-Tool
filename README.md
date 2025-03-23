@@ -139,16 +139,23 @@ As an assessment tool, event-based analytics may not be essential unless the too
 
 <h4>4.3 Front-End </h4>
 <p>
-    
+    Teck: HTML, Tailwind CSS, JavaScript
 </p>
+This tools and languages provide a fast, responsive, and clean interface. HTML structures the content, Tailwind ensures responsive design with minimal effort, and JavaScript adds interactivity.
+
 
 <h4>4.4 Back-End</h4>
 <p>
-    
+    Teck: Dyjongo, Python, SQL
 </p>
+Django is a secure, scalable, and developer-friendly Python framework. Dyjongo safely manages SQL data and reduces the risk of injection attacks. Python is fast, scalable, and development friendly.
+
 
 <h4>4.5 Data Protection</h4>
 <p>
+    Two items:
+   1) Dyjongo built in tools, features, and ORM will be used. 
+   2) SQL will be used in a safely manner to avoid security issues. 
     
 </p>
 
@@ -157,20 +164,21 @@ As an assessment tool, event-based analytics may not be essential unless the too
 
 <h3>5 Hosting Options </h3>
 
-<h4>5.1 Wordpress </h4>
+<h4>5.1 Cloud Server Provider</h4>
 <p>
-    
+    Cloud service providers like AWS, Google Cloud, and Azure give you full control over your application's infrastructure; install your Django app, set up your own SQL database, and scale resources based on demand. 
+
+Cost: Pay-as-you-go pricing
+
 </p>
 
-<h4>5.2 Cloud Server Provider</h4>
-<p>
-    
-</p>
 
-
-<h4>5.3 PaaS </h4>
+<h4>5.2 PaaS </h4>
 <p>
-    
+    PaaS options like Heroku and PythonAnywhere simplify the deployment process by handling the server-side setup for you. You can focus on building your application, push your code, and let the platform manage the hosting, scaling, and basic infrastructure. This approach is ideal for smaller projects or developers who prefer to avoid server administration.
+
+Cost: Free tiers available; plans start around $5–$10 per month.
+
 </p>
 
 

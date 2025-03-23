@@ -60,15 +60,16 @@ Document History<br>
 </p>
 
 
-<h4>2.2 Assessing Competency, Cultural Fit, Adaptability, Compliance, Soft Skills, and Technical Proficiencies</h4>
+<h4>2.2 Assessing Competency, Cultural Fit, Adaptability, Compliance, Soft Skills </h4>
 
-<p>   -------------------------------  </p>
+<p>  To ensure candidates not only meet job-specific requirements but also align with the organization’s culture, values, and ethical expectations </p>
 
 <h4>2.3 Follow WR Conceptual Foundations  </h4>
 
 
 <p>
   Foundations Criterias: Self-Development, Critical Thinking, Equity & Inclusion, Leadership, Professionalism, Teamwork, Technology
+  </p>
 
    <div align="center">
   <img src="figures/foundationdiagram.jpg" alt="foundation-diagram">
@@ -77,9 +78,40 @@ Document History<br>
 
 </div>
 
-    //Description of Image// [1]
-</p>
 
+This diagram represents a conceptual model of Work Readiness (WR), which is in the study of Kamini and her teammates that is published in 2024, integrating multiple levels and theoretical approaches to describe how individuals become prepared for the workforce. The model is structured around an equilibrium/transformative approach, demand and supply approach. In addition, the model also affected by region, technology, social factors, economic factors, etc.
+
+-> Demand / Functional Approach represents the organizational needs:
+    -> Focus: The needs and expectations of employers for the position.
+-> Supply / Behavioural Approach represents the individual readiness
+    -> Focus: How individual can express/demonstrate themselves by behaviour, goal, and personal development.
+
+-> Educational Institutions:
+    Role: Prepares individuals through cirriculum, traning, and skill development.
+    As an example, Douglas College's learning objectives for the WR are the following:
+    --------------------------------------------------------------------------  [add reference]
+        Identify barriers to communication and use strategies to overcome barriers.
+        Display/use effective communications.
+        Engage in active listening.
+        Differentiate between passive, aggressive and assertive communication.
+        Demonstrate initiative, dependability and reliability on the job.
+        Present themselves at job interviews in a professional manner.
+        Respond to interview questions by representing their strengths.
+        Ask relevant questions of potential employers.
+        Employ appropriate conversational skills with fellow students, coworkers and employers.
+        Identify and demonstrate safe work practices as per WorkSafe BC guidelines.
+        Demonstrate respectful interactions in a diverse multi-cultural learning/work environment.
+        Demonstrate cooperative workplace behaviours.
+        Identify ways of demonstrating initiative on the job.
+        Demonstrate problem-solving strategies.
+        Describe personal attributes, strengths and challenges.
+        Prepare for an interview.
+        Participate in role plays.
+        Present himself/herself at job interviews in a professional manner.
+        Respond to interview questions by representing his/her strengths.
+    --------------------------------------------------------------------------
+
+This research and similar researches will help me to structure the assessment's context in a professional and constructive way.
 
 
 <h4>2.4 Adaptive Assessment Engine [Optional] </h4>

@@ -259,7 +259,7 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 <h4>7.1 Internal Interactions </h4>
 <p>
-Organization will manage the assessment process, track student progress, and grand access to assess takers to see the result for feedback purposes.
+The client organization will be responsible for managing the assessment process, monitoring progress, and maintaining user access. Authorized staff will also grant assess takers permission to view their results and receive feedback to support their development.
     
 </p>
 
@@ -288,17 +288,30 @@ Organization may grand permission-based access to reveal results or insights to 
 
 <h3>8 Known Constraints to Development</h3>
 
-<h4>8.1 </h4>
+<h4>8.1 Technical Skills and Learning Curve</h4>
 <p>
     
+As a student-led project, development may be constrained by limited experience in cloud deployment, data security compliance (e.g., GDPR, PIPA), and integration of advanced front-end frameworks like React or Tailwind CSS.
 
 </p>
+<br>
 
 
+<h4>8.2 Hosting and Deployment Limitations</h4>
+<p>
+While several hosting options are available, free or low-cost platforms (Heroku, PythonAnywhere) may impose limitations on storage, performance, scalability, or access to advanced configurations. These constraints could impact the application's reliability under higher usage.
+</p>
+<br>
 
 
 
 <br>
+<h4>8.3 Data Privacy and Legal Compliance</h4>
+<p>
+Ensuring compliance with data protection regulations such as PIPA (British Columbia) and GDPR (if applicable) may introduce complexity in how data is collected, stored, and shared.
+</p>
+<br>
+
 
 
 

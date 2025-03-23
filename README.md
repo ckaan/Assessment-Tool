@@ -82,9 +82,9 @@ Document History<br>
 This diagram represents a conceptual model of Work Readiness (WR), which is in the study of Kamini and her teammates that is published in 2024, integrating multiple levels and theoretical approaches to describe how individuals become prepared for the workforce. The model is structured around an equilibrium/transformative approach, demand and supply approach. In addition, the model also affected by region, technology, social factors, economic factors, etc.  <br>
 
 -> Demand / Functional Approach represents the organizational needs:  <br>
-    -> Focus: The needs and expectations of employers for the position.  <br>
+ Focus: The needs and expectations of employers for the position.  <br><br>
 -> Supply / Behavioural Approach represents the individual readiness  <br>
-    -> Focus: How individual can express/demonstrate themselves by behaviour, goal, and personal development.  <br>
+ Focus: How individual can express/demonstrate themselves by behaviour, goal, and personal development.  <br><br>
 
 -> Educational Institutions:  <br>
     Role: Prepares individuals through cirriculum, traning, and skill development.  <br>

@@ -319,38 +319,97 @@ Ensuring compliance with data protection regulations such as PIPA (British Colum
 
 
 <h3>9 Privacy and Security</h3>
-
-<h4>9.1 </h4>
+<br>
 <p>
-    
-
+    The system will prioritize user privacy by implementing secure login protocols, encrypted data storage, and controlled access permissions. Sensitive user data (such as assessment results, contact details, or login credentials) will be handled in compliance with applicable regulations of PIPA. 
+    <br>
+Only client organization will have access to personally identifiable information (PII), and audit logs may be used to track access and usage for accountability. Consent mechanisms and data securing strategies will be integrated when necessary and applicable.
 </p>
-
-
-
-
-
-
-
-
-
 <br>
 
 
 
 <h3>10 Accessibility and Design Elements</h3>
 
-<h4>10.1 </h4>
+<br>
+<h4>10.1 Responsive Design</h4>
 <p>
-    
-
+    Responsive design principles will also be used to ensure that the interface is optimized for use on desktops, tablets, and mobile devices via Tailwind CSS. 
 </p>
+<br>
 
 
+<br>
+<h4>10.2 Accessibility Considerations</h4>
+<br>
+<h4>10.2.1 Low Vision Users</h4>
+<p>
+Issue: Difficulty reading small text or low-contrast elements.
+
+Solution:
+
+Use high color contrast (meet WCAG 2.1 AA: at least 4.5:1).
+Avoid light gray on white or similar combinations.
+Use scalable units (e.g., rem, %) instead of fixed px for font sizes.
+
+    
+</p>
+<br>
+
+<br>
+<h4>10.2.2 Visual Distoriented Users</h4>
+<p>
+Issue: Hard to follow layouts with distant label-field pairings.
+
+Solution:
+Use proximity to group related elements.
+Place labels directly above or beside inputs.
+</p>
+<br>
 
 
 
 <br>
+<h4>10.2.3 Colorblind Users</h4>
+<p>
+Issue: Inability to interpret color-only cues.
+
+Solution:
+Never rely on color alone — pair it with text, icons, or patterns.
+Use color-blind–safe palettes.
+
+</p>
+<br>
+
+
+<br>
+<h4>10.2.4 Users with ADHD</h4>
+<p>
+Issue: Distracting UI, poor fonts, or cluttered layouts reduce comprehension.
+
+Solution:
+Use clean, readable fonts (like Arial, Roboto, or system fonts).
+Break long content into chunks with headings and spacing.
+Avoid auto-playing content.
+
+</p>
+<br>
+
+
+<br>
+<h4>10.2.5 Screen Reader</h4>
+<p>
+Issue: Lack of labels, landmarks, or descriptive structure.
+    
+Solution:
+Ensure all buttons and links have meaningful text, not just icons.
+
+</p>
+<br>
+
+
+
+
 
 
 

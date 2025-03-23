@@ -89,31 +89,32 @@ This diagram represents a conceptual model of Work Readiness (WR), which is in t
 -> Educational Institutions:
     Role: Prepares individuals through cirriculum, traning, and skill development.
     As an example, Douglas College's learning objectives for the WR are the following:
+    <br>
     --------------------------------------------------------------------------  [add reference]
-        Identify barriers to communication and use strategies to overcome barriers.
-        Display/use effective communications.
-        Engage in active listening.
-        Differentiate between passive, aggressive and assertive communication.
-        Demonstrate initiative, dependability and reliability on the job.
-        Present themselves at job interviews in a professional manner.
-        Respond to interview questions by representing their strengths.
-        Ask relevant questions of potential employers.
-        Employ appropriate conversational skills with fellow students, coworkers and employers.
-        Identify and demonstrate safe work practices as per WorkSafe BC guidelines.
-        Demonstrate respectful interactions in a diverse multi-cultural learning/work environment.
-        Demonstrate cooperative workplace behaviours.
-        Identify ways of demonstrating initiative on the job.
-        Demonstrate problem-solving strategies.
-        Describe personal attributes, strengths and challenges.
-        Prepare for an interview.
-        Participate in role plays.
-        Present himself/herself at job interviews in a professional manner.
-        Respond to interview questions by representing his/her strengths.
-    --------------------------------------------------------------------------
+        Identify barriers to communication and use strategies to overcome barriers.  <br>
+        Display/use effective communications.  <br>
+        Engage in active listening.  <br>
+        Differentiate between passive, aggressive and assertive communication.  <br>
+        Demonstrate initiative, dependability and reliability on the job.  <br>
+        Present themselves at job interviews in a professional manner.  <br>
+        Respond to interview questions by representing their strengths.  <br>
+        Ask relevant questions of potential employers.  <br>
+        Employ appropriate conversational skills with fellow students, coworkers and employers.  <br>
+        Identify and demonstrate safe work practices as per WorkSafe BC guidelines.  <br>
+        Demonstrate respectful interactions in a diverse multi-cultural learning/work environment.  <br>
+        Demonstrate cooperative workplace behaviours.  <br>
+        Identify ways of demonstrating initiative on the job.  <br>
+        Demonstrate problem-solving strategies.  <br>
+        Describe personal attributes, strengths and challenges.  <br>
+        Prepare for an interview.  <br>
+        Participate in role plays.  <br>
+        Present himself/herself at job interviews in a professional manner.  <br>
+        Respond to interview questions by representing his/her strengths.  <br>
+    --------------------------------------------------------------------------  <br>
 
 This research and similar researches will help me to structure the assessment's context in a professional and constructive way.
 
-
+  <br>
 <h4>2.4 Adaptive Assessment Engine [Optional] </h4>
 
 

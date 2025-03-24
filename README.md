@@ -226,15 +226,16 @@ Django is a secure, scalable, and developer-friendly Python framework, ideal for
 
 <h3>5 Hosting Options </h3>
 <p> Essentially we are looking for a hoster that supports:
-Python (main language)
+<br>
+Python 
 
-Django (web framework)
+Django 
 
-SQL database (e.g., PostgreSQL or MySQL)
+SQL database 
 
-JavaScript (on the frontend, no special server support needed since it runs in-browser)
+JavaScript 
 
-static files support for CSS
+Static files support for CSS
 <br>
 </p>
 <h4>5.1 Cloud Server Provider</h4>
@@ -275,7 +276,8 @@ Cost: Some free plans available, typically $7–$15/month for small apps
 <br>
 <h3>6 Intended Users of System</h3>
 <p>
-    The product is intended to be used by two user types: <br>
+    The product is intended to be used by two user types: 
+    <br>
     1) Organization: They will have the authority to see the results <br>
         -Career Services, Academic Advisors <br>
         -Employers and HR Professionals <br>

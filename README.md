@@ -26,7 +26,7 @@ Document History<br>
 | **Version** | **When** | **Who** | **What** |
 | ----------- | -------- | ------- | -------- |
 | 1.0 | 2025-03-20 | Kaan | Initial Drafting |
-| 1.1 | 2025-03-20 | Kaan | Recommendation Report Completed - Phase 1 |
+| 1.1 | 2025-03-24 | Kaan | Recommendation Report Completed - Phase 1 |
 
 
 <br>
@@ -34,11 +34,11 @@ Document History<br>
 <p> The product aims to assess individuals on Job Readiness, which is based on pre-determined values and vision. </p>
     
    - **Enchance Matching Quality:** Identify suitable candidates efficiently by assessing their readiness in alignment with job requirements
-   - **Alignment with Organizational and Industry Goals:** Scoring candidates who match the skillset, attitudes, and work ethics. 
-   - **Fairness:** Ensuring implementing consistent and objective evaluation methods to minimize biases associated with subjective judgments. ​
-   - **Resource Optimization:** Optimize hiring processes by focusing resources on candidates who show higher potential and readiness.
+   - **Alignment with Organizational and Industry Goals:** Scoring candidates who match the skillset, attitudes, and work ethics
+   - **Fairness:** Ensuring implementing consistent and objective evaluation methods to minimize biases associated with subjective judgments
+   - **Resource Optimization:** Optimize hiring processes by focusing resources on candidates who show higher potential and readiness
      
-<p>With this tool, identifying candidates who are the best fit for the role by objectively assessing their skills, attitudes, and readiness. This project aims to help optimize recruitment, ensures fair and unbiased hiring decisions, and aligns new hires with company goals. Ultimately, the tool saves time and resources, hoping to lead to better employee engagement and lower turnover.</p>
+<p>With this tool, identifying candidates who are the best fit for the role by objectively assessing their skills, attitudes, and readiness. This project aims to help optimize recruitment, ensures fair and unbiased hiring decisions, and aligns new hires with company goals. Ultimately, the tool saves time and resources, hoping to lead to better employee engagement and lower turnover while also ensuring worker satisfaction.</p>
 
 
 <br>

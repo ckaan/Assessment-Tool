@@ -361,7 +361,7 @@ Ensuring compliance with data protection regulations such as PIPA (British Colum
 <h3>9 Privacy and Security</h3>
 <br>
 <p>
-    The system will prioritize user privacy by implementing secure login protocols, encrypted data storage, and controlled access permissions. Sensitive user data (such as assessment results, contact details, or login credentials) will be handled in compliance with applicable regulations of PIPA. 
+    The system will prioritize user privacy by implementing secure login protocols, encrypted data storage, and controlled access permissions, which is making sure users only access data they're authorized to see. Sensitive user data (such as assessment results, contact details, or login credentials) will be handled in compliance with applicable regulations of PIPA. 
     <br>
 Only client organization will have access to personally identifiable information (PII), and audit logs may be used to track access and usage for accountability. Consent mechanisms and data securing strategies will be integrated when necessary and applicable.
 </p>

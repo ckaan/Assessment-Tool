@@ -278,6 +278,7 @@ Cost: Some free plans available, typically $7–$15/month for small apps
 <p>
     The product is intended to be used by two user types: 
     <br>
+    <br>
     1) Organization: They will have the authority to see the results <br>
         -Career Services, Academic Advisors <br>
         -Employers and HR Professionals <br>
@@ -313,7 +314,7 @@ The client organization will be responsible for managing the assessment process,
 <p>
 Assessment Takers (students, workers) will access the platform through a secure link or login, complete the questionnaire, and receive immediate or follow-up feedback.
 
-Organization may grant permission-based access to reveal results or insights to guide hiring and training decisions.
+Organization may grant permission-based access to reveal results or insights that support development, feedback, or educational planning.
 </p>
 <br>
 

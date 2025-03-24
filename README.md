@@ -94,8 +94,8 @@ This diagram represents a conceptual model of Work Readiness (WR), which is in t
     --------------------------------------------------------------------------  [add reference]   <br>
     <p>
     
- 🗣️ Communication
- 
+ 🗣️ Communication <br>
+
 Identify barriers to communication and use strategies to overcome them.
 
 Display and use effective communication techniques.
@@ -106,8 +106,8 @@ Differentiate between passive, aggressive, and assertive communication.
 
 Employ appropriate conversational skills with fellow students, coworkers, and employers.
 <br>  
-
-👔 Professionalism 
+ <br>
+👔 Professionalism  <br>
 Present themselves at job interviews in a professional manner.
 
 Respond to interview questions by representing their strengths.
@@ -118,8 +118,8 @@ Prepare for an interview.
 
 Participate in role plays simulating professional scenarios.
 <br>
-
-💼 Ethics
+ <br>
+💼 Ethics <br>
 Demonstrate initiative, dependability, and reliability on the job.
 
 Demonstrate cooperative workplace behaviours.
@@ -128,14 +128,14 @@ Demonstrate respectful interactions in a diverse, multicultural work environment
 
 Identify ways of demonstrating initiative on the job.
 <br>
-
-⚙️ Critical Thinking
+ <br>
+⚙️ Critical Thinking <br>
 Demonstrate problem-solving strategies.
 
 Describe personal attributes, strengths, and challenges.
 <br>
-
-🦺 Workplace Safety
+ <br>
+🦺 Workplace Safety <br>
 Identify and demonstrate safe work practices in accordance with WorkSafe BC guidelines.
     --------------------------------------------------------------------------  <br>
 </p>

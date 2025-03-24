@@ -312,7 +312,7 @@ The client organization will be responsible for managing the assessment process,
 <h4>7.2 External Interactions </h3>
 
 <p>
-Assessment Takers (students, workers) will access the platform through a secure link or login, complete the questionnaire, and receive immediate or follow-up feedback.
+Assessment Takers (students, workers) will access the platform through a secure link or login, complete the questionnaire, and receive follow-up feedback.
 
 Organization may grant permission-based access to reveal results or insights that support development, feedback, or educational planning.
 </p>

@@ -225,7 +225,18 @@ Django is a secure, scalable, and developer-friendly Python framework, ideal for
 
 
 <h3>5 Hosting Options </h3>
+<p> Essentially we are looking for a hoster that supports:
+Python (main language)
 
+Django (web framework)
+
+SQL database (e.g., PostgreSQL or MySQL)
+
+JavaScript (on the frontend, no special server support needed since it runs in-browser)
+
+static files support for CSS
+<br>
+</p>
 <h4>5.1 Cloud Server Provider</h4>
 <p>
     Cloud service providers like AWS, Google Cloud, and Azure give you full control over your application's infrastructure; install your Django app, set up your own SQL database, and scale resources based on demand. 
@@ -255,7 +266,6 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 
 <h4>5.4 Container Hosting with Docker </h4> 
-<br>
 Cons: Requires Docker knowledge
 <br>
 Cost: Some free plans available, typically $7–$15/month for small apps

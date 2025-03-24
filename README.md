@@ -33,9 +33,9 @@ Document History<br>
 <h3>1. Product Overview</h3>
 <p> The product aims to assess individuals on Job Readiness, which is based on pre-determined values and vision. </p>
     
-   - **Enchance Matching Quality:** Identify suitable candidates efficiently by assessing their readiness in alignment with job requirements
-   - **Alignment with Organizational and Industry Goals:** Scoring candidates who match the skillset, attitudes, and work ethics
-   - **Fairness:** Ensuring implementing consistent and objective evaluation methods to minimize biases associated with subjective judgments
+   - **Enhance Matching Quality:** Identify suitable candidates efficiently by assessing their readiness in alignment with job requirements
+   - **Alignment with Organizational and Industry Goals:** Score candidates based on alignment with required skills, attitudes, and work ethics that reflect organizational and industry goals
+   - **Fairness:** Ensuring consistent and objective evaluation methods are implemented to minimize biases associated with subjective judgments
    - **Resource Optimization:** Optimize hiring processes by focusing resources on candidates who show higher potential and readiness
      
 <p>With this tool, identifying candidates who are the best fit for the role by objectively assessing their skills, attitudes, and readiness. This project aims to help optimize recruitment, ensures fair and unbiased hiring decisions, and aligns new hires with company goals. Ultimately, the tool saves time and resources, hoping to lead to better employee engagement and lower turnover while also ensuring worker satisfaction.</p>
@@ -88,7 +88,7 @@ This diagram represents a conceptual model of Work Readiness (WR), which is in t
  Focus: How individual can express/demonstrate themselves by behaviour, goal, and personal development.  <br><br>
 
 -> Educational Institutions:  <br>
-    Role: Prepares individuals through cirriculum, traning, and skill development.  <br>
+    Role: Prepares individuals through cirriculum, training, and skill development.  <br>
     As an example, Douglas College's learning objectives for the WR are the following:
     <br>
     --------------------------------------------------------------------------  [add reference]   <br>
@@ -115,12 +115,11 @@ This diagram represents a conceptual model of Work Readiness (WR), which is in t
 
 This research and similar researches will help me to structure the assessment's context in a professional and constructive way.
 
+
   <br>
 <h4>2.4 Adaptive Assessment Engine [Optional] </h4>
-
-
 <p>
-  The application must utilize artificial intelligence to dynamically adjust the difficulty and relevance of assessment questions based on the user's responses. This ensures a personalized evaluation experience that accurately reflects an individual's job readiness by focusing on their unique strengths and areas for improvement.
+  The application may utilize artificial intelligence to dynamically adjust the difficulty and relevance of assessment questions based on the user's responses. This ensures a personalized evaluation experience that accurately reflects an individual's job readiness by focusing on their unique strengths and areas for improvement.
 </p>
 
 
@@ -135,16 +134,18 @@ This research and similar researches will help me to structure the assessment's 
    <br></br> 
    - There are five personal readiness standards on the test; an employer must meet all of them to be considered for the position
 
+
 <h4>3.2 CareerForce's Employment Readiness Assessment [3] </h4>
 <p>
     - Assessment consists of 13 questions, which are classified as "About You", "Computer and Basic Skills", "Job Search Skills", "Process"
      <br></br>
-    - Participants selects the statements that best represent their situation and receive recommendations to enchance job reaadiness.
+    - Participants selects the statements that best represent their situation and receive recommendations to enhance job readiness.
 </p>
+
 
 <h4>3.3 Gallup's CliftonStrengths Assessment [4] </h4>
 <p>
-    - Assessment consists of 177 parired statements, requiring participants to choose which best describes them, completed in 30 mins.
+    - Assessment consists of 177 paired statements, requiring participants to choose which best describes them, completed in 30 mins.
      <br></br>
     - Assessment is classified in four different categories: Executing, Influencing, Relationship Building, Strategic Thinking
 </p>
@@ -180,7 +181,7 @@ This tools and languages provide a fast, responsive, and clean interface. HTML s
 
 <h4>4.4 Back-End</h4>
 <p>
-    Teck: Dyjongo, Python, SQL
+    Teck: Django, Python, SQL
 </p>
 Django is a secure, scalable, and developer-friendly Python framework. Dyjongo safely manages SQL data and reduces the risk of injection attacks. Python is fast, scalable, and development friendly.
 
@@ -229,8 +230,6 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 
 <h3>6 Intended Users of System</h3>
-
-<h4>6.1 </h4>
 <p>
     The product is intended to be used by two user types: <br>
     1) Organization: They will have the authority to see the results <br>
@@ -241,11 +240,6 @@ Cost: Free tiers available; plans start around $5–$10 per month.
         -Employee <br>
         -University Student  <br>
 </p>
-
-
-
-
-
 <br>
 
 
@@ -258,11 +252,13 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 <h3>7 Known Interactions Within or Outside the Client Organization</h3>
 
+
 <h4>7.1 Internal Interactions </h4>
 <p>
 The client organization will be responsible for managing the assessment process, monitoring progress, and maintaining user access. Authorized staff will also grant assess takers permission to view their results and receive feedback to support their development.
-    
 </p>
+
+
 
 
 <h4>7.2 External Interactions </h3>
@@ -270,13 +266,8 @@ The client organization will be responsible for managing the assessment process,
 <p>
 Assessment Takers (students, workers) will access the platform through a secure link or login, complete the questionnaire, and receive immediate or follow-up feedback.
 
-Organization may grand permission-based access to reveal results or insights to guide hiring and training decisions.
+Organization may grant permission-based access to reveal results or insights to guide hiring and training decisions.
 </p>
-
-
-
-
-
 <br>
 
 

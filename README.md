@@ -254,10 +254,13 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 
 
-<h4>5.4 Container Hosting with Docker </h4> [Optional]
+<h4>5.4 Container Hosting with Docker </h4> 
+<br>
+Cons: Requires Docker knowledge
+<br>
+Cost: Some free plans available, typically $7–$15/month for small apps
 
-
-
+<br>
 
 
 <h3>6 Intended Users of System</h3>

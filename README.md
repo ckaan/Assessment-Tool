@@ -370,6 +370,7 @@ Only client organization will have access to personally identifiable information
 
 
 <h3>10 Accessibility and Design Elements</h3>
+  The project will aim to comply with the Web Content Accessibility Guidelines (WCAG) to ensure inclusive and accessible design practices for all users [8].
 
 <br>
 <h4>10.1 Responsive Design</h4>
@@ -380,7 +381,7 @@ Only client organization will have access to personally identifiable information
 
 
 <br>
-<h4>10.2 Accessibility Considerations</h4>
+<h4>10.2 Accessibility Considerations [9]</h4>
 <br>
 <h4>10.2.1 Low Vision Users</h4>
 <p>
@@ -477,6 +478,10 @@ Ensure all buttons and links have meaningful text, not just icons.
 [6]     Povio, “Pros and Cons of Responsive Web Apps vs Native Mobile Apps,” Povio Blog, 2024. [Online]. Available: https://povio.com/blog/pros-and-cons-of-responsive-web-apps-vs-native-mobile-apps
 
 [7]     Mixpanel, “What App Analytics Can Tell You About Your Product That Web Analytics Can’t,” Mixpanel Blog, 2024. [Online]. Available: https://mixpanel.com/blog/what-app-analytics-can-tell-you-about-your-product-that-web-analytics-cant/
+
+[8]     W3C, “Web Content Accessibility Guidelines (WCAG),” W3C Web Accessibility Initiative (WAI), 2023. [Online]. Available: https://www.w3.org/WAI/standards-guidelines/wcag/
+
+[9]     Princeton University, “Design | Digital Accessibility,” Princeton Digital Accessibility, 2023. [Online]. Available: https://digital.accessibility.princeton.edu/how/design
 
 </p>
 

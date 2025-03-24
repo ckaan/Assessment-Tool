@@ -26,6 +26,7 @@ Document History<br>
 | **Version** | **When** | **Who** | **What** |
 | ----------- | -------- | ------- | -------- |
 | 1.0 | 2025-03-20 | Kaan | Initial Drafting |
+| 1.1 | 2025-03-20 | Kaan | Recommendation Report Completed - Phase 1 |
 
 
 <br>

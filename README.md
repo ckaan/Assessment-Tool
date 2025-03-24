@@ -201,7 +201,7 @@ As an assessment tool, event-based analytics may not be essential unless the pla
 
 <h4>4.3 Front-End </h4>
 <p>
-    Tech: HTML, Tailwind CSS, JavaScript
+    Tech: HTML, Tailwind CSS, JavaScript, React [Optional]
 </p>
 These tools provide a responsive and modern UI. HTML handles structure, Tailwind CSS ensures layout and accessibility, and JavaScript manages interactivity.
 
@@ -210,14 +210,14 @@ These tools provide a responsive and modern UI. HTML handles structure, Tailwind
 <p>
     Tech: Django, Python, SQL
 </p>
-Django is a secure, scalable, and developer-friendly Python framework. Django safely manages SQL data and reduces the risk of injection attacks. Python is fast, scalable, and development friendly.
+Django is a secure, scalable, and developer-friendly Python framework, ideal for building robust web applications. It includes built-in protections such as input validation, unique secret tokens, and secure authentication. Django's ORM safely manages SQL operations, reducing the risk of SQL injection and data leaks. Python enhances development with its simplicity, speed, and wide range of libraries.
 
 
 <h4>4.5 Data Protection</h4>
 <p>
     Two items:<br>
-   1) Django built in tools, features, and ORM will be used. <br>
-   2) SQL will be used in a safely manner to avoid security issues. <br>
+   1) Django's built-in security features and ORM will be used to manage data operations safely and prevent common web vulnerabilities. <br>
+   2) SQL will be written and executed using best practices, including parameterized queries and restricted access permissions, to minimize the risk of injection attacks or unauthorized data exposure. <br>
     
 </p>
 
@@ -234,7 +234,7 @@ Cost: Pay-as-you-go pricing
 
 </p>
 
-
+<br>
 <h4>5.2 PaaS </h4>
 <p>
     PaaS options like Heroku and PythonAnywhere let you focus on building your application, push your code, and platform manages the hosting, scaling, and basic infrastructure. This approach avoids server administration.
@@ -242,15 +242,19 @@ Cost: Pay-as-you-go pricing
 Cost: Free tiers available; plans start around $5–$10 per month.
 
 </p>
+<br>
 
 
+<h4>5.3 Institution Hosting </h4>
+<p>
+    UVIC might offer institutional hosting services or internal servers that can host web-based tools for research or pilot projects. 
 
+</p>
 <br>
 
 
 
-
-
+<h4>5.4 Container Hosting with Docker </h4> [Optional]
 
 
 

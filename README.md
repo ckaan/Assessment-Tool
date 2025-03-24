@@ -331,7 +331,7 @@ Organization may grant permission-based access to reveal results or insights tha
 <h4>8.1 Technical Skills and Learning Curve</h4>
 <p>
     
-As a student-led project, development may be constrained by limited experience in cloud deployment, data security compliance (e.g., GDPR, PIPA), and integration of advanced front-end frameworks like React or Tailwind CSS.
+As a student-led project, development may be constrained by limited experience in cloud deployment, SQL, data security compliance (PIPA), and integration of advanced front-end frameworks like React or Tailwind CSS.
 
 </p>
 <br>
@@ -348,7 +348,7 @@ While several hosting options are available, free or low-cost platforms (Heroku,
 <br>
 <h4>8.3 Data Privacy and Legal Compliance</h4>
 <p>
-Ensuring compliance with data protection regulations such as PIPA (British Columbia) and GDPR (if applicable) may introduce complexity in how data is collected, stored, and shared.
+Ensuring compliance with data protection regulations such as PIPA (British Columbia) may introduce complexity in how data is collected, stored, and shared.
 </p>
 <br>
 

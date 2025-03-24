@@ -416,7 +416,7 @@ Place labels directly above or beside inputs.
 Issue: Inability to interpret color-only cues.
 
 Solution:
-Never rely on color alone — pair it with text, icons, or patterns.
+Never rely on color alone;pair it with text, icons, or patterns.
 Use color-blind–safe palettes.
 
 </p>

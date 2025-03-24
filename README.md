@@ -272,7 +272,7 @@ Cost: Some free plans available, typically $7–$15/month for small apps
 
 <br>
 
-
+<br>
 <h3>6 Intended Users of System</h3>
 <p>
     The product is intended to be used by two user types: <br>
@@ -280,6 +280,7 @@ Cost: Some free plans available, typically $7–$15/month for small apps
         -Career Services, Academic Advisors <br>
         -Employers and HR Professionals <br>
         -Educational Institutions  <br>
+    <br>
     2) Assess Takers: They will complete assessments to evaluate their preparedness for the workplace and the result is shown by organization's permission <br>
         -Employee <br>
         -University Student  <br>

@@ -105,7 +105,8 @@ Engage in active listening.
 Differentiate between passive, aggressive, and assertive communication.
 
 Employ appropriate conversational skills with fellow students, coworkers, and employers.
-<br>
+<br>  
+
 👔 Professionalism 
 Present themselves at job interviews in a professional manner.
 
@@ -117,6 +118,7 @@ Prepare for an interview.
 
 Participate in role plays simulating professional scenarios.
 <br>
+
 💼 Ethics
 Demonstrate initiative, dependability, and reliability on the job.
 
@@ -126,11 +128,13 @@ Demonstrate respectful interactions in a diverse, multicultural work environment
 
 Identify ways of demonstrating initiative on the job.
 <br>
+
 ⚙️ Critical Thinking
 Demonstrate problem-solving strategies.
 
 Describe personal attributes, strengths, and challenges.
 <br>
+
 🦺 Workplace Safety
 Identify and demonstrate safe work practices in accordance with WorkSafe BC guidelines.
     --------------------------------------------------------------------------  <br>

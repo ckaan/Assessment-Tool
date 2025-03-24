@@ -36,7 +36,7 @@ Document History<br>
    - **Enhance Matching Quality:** Identify suitable candidates efficiently by assessing their readiness in alignment with job requirements
    - **Alignment with Organizational and Industry Goals:** Score candidates based on alignment with required skills, attitudes, and work ethics that reflect organizational and industry goals
    - **Fairness:** Ensuring consistent and objective evaluation methods are implemented to minimize biases associated with subjective judgments
-   - **Resource Optimization:** Maximize the efficiency of support and development efforts by identifying individuals who demonstrate higher levels of readiness and potential, allowing targeted use of training and advisory resources
+   - **Resource Optimization:** Maximize the efficiency of support and development efforts by identifying individuals who demonstrate higher levels of readiness and potential, suggesting training and advisory resources
      
 <p>This tool helps identify individuals' strengths and areas for growth by objectively evaluating their skills, attitudes, and overall readiness. The project aims to support more informed development planning, ensure fair and unbiased assessments, and promote alignment with organizational expectations. Ultimately, it seeks to improve engagement and support efforts, also contribute to individual success and satisfaction.</p>
 

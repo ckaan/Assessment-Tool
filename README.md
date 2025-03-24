@@ -389,9 +389,9 @@ Issue: Difficulty reading small text or low-contrast elements.
 
 Solution:
 
-Use high color contrast (meet WCAG 2.1 AA: at least 4.5:1).
+Use high color contrast (meet WCAG).
 Avoid light gray on white or similar combinations.
-Use scalable units (e.g., rem, %) instead of fixed px for font sizes.
+Use scalable units instead of fixed px for font sizes.
 
     
 </p>
@@ -429,7 +429,7 @@ Use color-blind–safe palettes.
 Issue: Distracting UI, poor fonts, or cluttered layouts reduce comprehension.
 
 Solution:
-Use clean, readable fonts (like Arial, Roboto, or system fonts).
+Use clean, readable fonts .
 Break long content into chunks with headings and spacing.
 Avoid auto-playing content.
 

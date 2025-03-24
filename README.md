@@ -195,6 +195,7 @@ This research and similar researches will help me to structure the assessment's 
 <h4>4.2 Application VS Web Analytics </h4>
 <p>
  Web Analytics: Enables website owners to track metrics like unique visitors, page views, and user demographics, providing insights into the number of visits per page and overall site traffic [7]. ​
+ <br>
  App Analytics: Emphasizes event-based data, capturing specific user actions such as button clicks or feature usage, providing deeper insights into user behavior within the application [7].
 
 As an assessment tool, event-based analytics may not be essential unless the platform is publicly accessible. In such cases, SEO plays a more critical role in increasing visibility, while event-based tracking becomes valuable for monitoring user engagement when access is limited to invitations.

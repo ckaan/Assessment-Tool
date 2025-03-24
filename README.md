@@ -190,6 +190,7 @@ This research and similar researches will help me to structure the assessment's 
     Web apps are generally more cost-effective than mobile apps, as they only need to be developed once to run across all platforms, making them ideal for limited budgets [6].
 </p>
 
+
 <h4>4.2 Application VS Web Analytics </h4>
 <p>
  - Web Analytics: Enables website owners to track metrics like unique visitors, page views, and user demographics, providing insights into the number of visits per page and overall site traffic [7]. ​
@@ -198,6 +199,7 @@ This research and similar researches will help me to structure the assessment's 
 
 As an assessment tool, event-based analytics may not be essential unless the platform is publicly accessible. In such cases, SEO plays a more critical role in increasing visibility, while event-based tracking becomes valuable for monitoring user engagement when access is limited to invitations.
 </p>
+
 
 <h4>4.3 Front-End </h4>
 <p>
@@ -237,6 +239,8 @@ JavaScript
 
 Static files support for CSS
 <br>
+
+
 </p>
 <h4>5.1 Cloud Server Provider</h4>
 <p>
@@ -245,6 +249,7 @@ Static files support for CSS
 Cost: Pay-as-you-go pricing
 
 </p>
+
 
 <br>
 <h4>5.2 PaaS </h4>
@@ -257,6 +262,7 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 <br>
 
 
+
 <h4>5.3 Institution Hosting </h4>
 <p>
     UVIC might offer institutional hosting services or internal servers that can host web-based tools for research or pilot projects. 
@@ -266,12 +272,14 @@ Cost: Free tiers available; plans start around $5–$10 per month.
 
 
 
+
 <h4>5.4 Container Hosting with Docker </h4> 
 Cons: Requires Docker knowledge
 <br>
 Cost: Some free plans available, typically $7–$15/month for small apps
-
 <br>
+
+
 
 <br>
 <h3>6 Intended Users of System</h3>
@@ -292,20 +300,12 @@ Cost: Some free plans available, typically $7–$15/month for small apps
 
 
 
-
-
-
-
-
-
 <h3>7 Known Interactions Within or Outside the Client Organization</h3>
-
 
 <h4>7.1 Internal Interactions </h4>
 <p>
 The client organization will be responsible for managing the assessment process, monitoring progress, and maintaining user access. Authorized staff will also grant assess takers permission to view their results and receive feedback to support their development.
 </p>
-
 
 
 
@@ -317,12 +317,6 @@ Assessment Takers (students, workers) will access the platform through a secure 
 Organization may grant permission-based access to reveal results or insights that support development, feedback, or educational planning.
 </p>
 <br>
-
-
-
-
-
-
 
 
 
@@ -354,10 +348,6 @@ Ensuring compliance with data protection regulations such as PIPA (British Colum
 
 
 
-
-
-
-
 <h3>9 Privacy and Security</h3>
 <br>
 <p>
@@ -378,6 +368,7 @@ Only client organization will have access to personally identifiable information
     Responsive design principles will also be used to ensure that the interface is optimized for use on desktops, tablets, and mobile devices via Tailwind CSS. 
 </p>
 <br>
+
 
 
 <br>

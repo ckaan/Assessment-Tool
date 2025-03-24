@@ -138,7 +138,8 @@ Describe personal attributes, strengths, and challenges.
  <br>
 🦺 Workplace Safety <br>
 Identify and demonstrate safe work practices in accordance with WorkSafe BC guidelines.
-    --------------------------------------------------------------------------  <br>
+<br>
+ --------------------------------------------------------------------------  <br>
 </p>
 This research and similar researches will help me to structure the assessment's context in a professional and constructive way.
 
@@ -156,10 +157,9 @@ This research and similar researches will help me to structure the assessment's 
 <h3>3. Current Design(s)</h3>
 
 <h4>3.1 REDF's Job Readiness Assessment Tool [3] </h4>
-<p>There are two main factors:</p>
     - Supervisors evaluate employees on various performance standards using a 1 to 4 scale (1=Unsatisfactory, 4=Exemplary)
    <br></br> 
-   - There are five personal readiness standards on the test; an employer must meet all of them to be considered for the position
+    - There are five personal readiness standards on the test; an employer must meet all of them to be considered for the position
 
 
 <h4>3.2 CareerForce's Employment Readiness Assessment [4] </h4>

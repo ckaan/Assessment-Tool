@@ -38,7 +38,7 @@ Document History<br>
    - **Fairness:** Ensuring consistent and objective evaluation methods are implemented to minimize biases associated with subjective judgments
    - **Resource Optimization:** Optimize hiring processes by focusing resources on candidates who show higher potential and readiness
      
-<p>With this tool, identifying candidates who are the best fit for the role by objectively assessing their skills, attitudes, and readiness. This project aims to help optimize recruitment, ensures fair and unbiased hiring decisions, and aligns new hires with company goals. Ultimately, the tool saves time and resources, hoping to lead to better employee engagement and lower turnover while also ensuring worker satisfaction.</p>
+<p>This tool helps identify the most suitable candidates by objectively evaluating their skills, attitudes, and readiness. This project aims to help optimize recruitment, ensures fair and unbiased hiring decisions, and aligns new hires with company goals. Ultimately, the tool saves time and resources, hoping to lead to better employee engagement and lower turnover while also ensuring worker satisfaction.</p>
 
 
 <br>
@@ -48,7 +48,7 @@ Document History<br>
    - Evaluate Candidate Preparedness
       -  Develop a comprehensive assessment tool that evaluates candidates' cognitive, intrapersonal, and interpersonal competencies to ensure alignment with job requirements and organizational culture [1].
    - Identify Development Needs of Candidate
-      -  Implement an assessment system to identify candidates' development needs by evaluating their cognitive, interpersonal, and intrapersonal competencies; facilitating targeted training and professional growth.
+      -  The tool also highlights areas for growth, supporting personalized training and development plans
    - Legal and Data Protection Compliance
       - Comply with British Columbia Laws, PIPA.
 
@@ -89,30 +89,50 @@ This diagram represents a conceptual model of Work Readiness (WR), which is in t
 
 -> Educational Institutions:  <br>
     Role: Prepares individuals through cirriculum, training, and skill development.  <br>
-    As an example, Douglas College's learning objectives for the WR are the following:
+    As an example, Douglas College's learning objectives for the WR are the following; the objectives can be classified under 5 different groups such as Communication, Professionalism, Ethics, Critical Thinking Skills, Workplace Safety:
     <br>
     --------------------------------------------------------------------------  [add reference]   <br>
-        Identify barriers to communication and use strategies to overcome barriers.  <br>
-        Display/use effective communications.  <br>
-        Engage in active listening.  <br>
-        Differentiate between passive, aggressive and assertive communication.  <br>
-        Demonstrate initiative, dependability and reliability on the job.  <br>
-        Present themselves at job interviews in a professional manner.  <br>
-        Respond to interview questions by representing their strengths.  <br>
-        Ask relevant questions of potential employers.  <br>
-        Employ appropriate conversational skills with fellow students, coworkers and employers.  <br>
-        Identify and demonstrate safe work practices as per WorkSafe BC guidelines.  <br>
-        Demonstrate respectful interactions in a diverse multi-cultural learning/work environment.  <br>
-        Demonstrate cooperative workplace behaviours.  <br>
-        Identify ways of demonstrating initiative on the job.  <br>
-        Demonstrate problem-solving strategies.  <br>
-        Describe personal attributes, strengths and challenges.  <br>
-        Prepare for an interview.  <br>
-        Participate in role plays.  <br>
-        Present himself/herself at job interviews in a professional manner.  <br>
-        Respond to interview questions by representing his/her strengths.  <br>
-    --------------------------------------------------------------------------  <br>
+    <p>
+ 🗣️ Communication Skills
+Identify barriers to communication and use strategies to overcome them.
 
+Display and use effective communication techniques.
+
+Engage in active listening.
+
+Differentiate between passive, aggressive, and assertive communication.
+
+Employ appropriate conversational skills with fellow students, coworkers, and employers.
+
+👔 Professionalism & Interview Readiness
+Present themselves at job interviews in a professional manner.
+
+Respond to interview questions by representing their strengths.
+
+Ask relevant questions of potential employers.
+
+Prepare for an interview.
+
+Participate in role plays simulating professional scenarios.
+
+💼 Workplace Behavior & Ethics
+Demonstrate initiative, dependability, and reliability on the job.
+
+Demonstrate cooperative workplace behaviours.
+
+Demonstrate respectful interactions in a diverse, multicultural work environment.
+
+Identify ways of demonstrating initiative on the job.
+
+⚙️ Problem-Solving & Critical Thinking
+Demonstrate problem-solving strategies.
+
+Describe personal attributes, strengths, and challenges.
+
+🦺 Workplace Safety
+Identify and demonstrate safe work practices in accordance with WorkSafe BC guidelines.
+    --------------------------------------------------------------------------  <br>
+</p>
 This research and similar researches will help me to structure the assessment's context in a professional and constructive way.
 
 
@@ -174,22 +194,22 @@ As an assessment tool, event-based analytics may not be essential unless the too
 
 <h4>4.3 Front-End </h4>
 <p>
-    Teck: HTML, Tailwind CSS, JavaScript
+    Tech: HTML, Tailwind CSS, JavaScript
 </p>
-This tools and languages provide a fast, responsive, and clean interface. HTML structures the content, Tailwind ensures responsive design with minimal effort, and JavaScript adds interactivity.
+These tools provide a responsive and modern UI. HTML handles structure, Tailwind CSS ensures layout and accessibility, and JavaScript manages interactivity.
 
 
 <h4>4.4 Back-End</h4>
 <p>
-    Teck: Django, Python, SQL
+    Tech: Django, Python, SQL
 </p>
-Django is a secure, scalable, and developer-friendly Python framework. Dyjongo safely manages SQL data and reduces the risk of injection attacks. Python is fast, scalable, and development friendly.
+Django is a secure, scalable, and developer-friendly Python framework. Django safely manages SQL data and reduces the risk of injection attacks. Python is fast, scalable, and development friendly.
 
 
 <h4>4.5 Data Protection</h4>
 <p>
     Two items:<br>
-   1) Dyjongo built in tools, features, and ORM will be used. <br>
+   1) Django built in tools, features, and ORM will be used. <br>
    2) SQL will be used in a safely manner to avoid security issues. <br>
     
 </p>

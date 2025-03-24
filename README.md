@@ -88,10 +88,11 @@ This diagram represents a conceptual model of Work Readiness (WR), which is in t
  Focus: How individual can express/demonstrate themselves by behaviour, goal, and personal development.  <br><br>
 
 -> Educational Institutions:  <br>
-    Role: Prepares individuals through cirriculum, training, and skill development.  <br>
-    As an example, Douglas College's learning objectives for the WR are the following; the objectives can be classified under 5 different groups such as Communication, Professionalism, Ethics, Critical Thinking Skills, Workplace Safety:
+    Role: Prepares individuals through cirriculum, training, and skill development.  
     <br>
-    --------------------------------------------------------------------------  [add reference]   <br>
+    As an example, Douglas College's learning objectives for the WR are the following; the objectives can be classified under 5 different groups such as Communication, Professionalism, Ethics, Critical Thinking Skills, Workplace Safety [2]:
+    <br>
+    --------------------------------------------------------------------------     <br>
     <p>
     
  🗣️ Communication <br>
@@ -154,14 +155,14 @@ This research and similar researches will help me to structure the assessment's 
 <br>
 <h3>3. Current Design(s)</h3>
 
-<h4>3.1 REDF's Job Readiness Assessment Tool [2] </h4>
+<h4>3.1 REDF's Job Readiness Assessment Tool [3] </h4>
 <p>There are two main factors:</p>
     - Supervisors evaluate employees on various performance standards using a 1 to 4 scale (1=Unsatisfactory, 4=Exemplary)
    <br></br> 
    - There are five personal readiness standards on the test; an employer must meet all of them to be considered for the position
 
 
-<h4>3.2 CareerForce's Employment Readiness Assessment [3] </h4>
+<h4>3.2 CareerForce's Employment Readiness Assessment [4] </h4>
 <p>
     - Assessment consists of 13 questions, which are classified as "About You", "Computer and Basic Skills", "Job Search Skills", "Process"
      <br></br>
@@ -169,7 +170,7 @@ This research and similar researches will help me to structure the assessment's 
 </p>
 
 
-<h4>3.3 Gallup's CliftonStrengths Assessment [4] </h4>
+<h4>3.3 Gallup's CliftonStrengths Assessment [5] </h4>
 <p>
     - Assessment consists of 177 paired statements, requiring participants to choose which best describes them, completed in 30 mins.
      <br></br>
@@ -186,14 +187,14 @@ This research and similar researches will help me to structure the assessment's 
 <h3>4. Operating System</h3>
 <h4>4.1 Application VS Web Development Cost </h4>
 <p>
-    Web apps are generally more cost-effective than mobile apps, as they only need to be developed once to run across all platforms, making them ideal for limited budgets [5].
+    Web apps are generally more cost-effective than mobile apps, as they only need to be developed once to run across all platforms, making them ideal for limited budgets [6].
 </p>
 
 <h4>4.2 Application VS Web Analytics </h4>
 <p>
-- Web Analytics: Enables website owners to track metrics like unique visitors, page views, and user demographics, providing insights into the number of visits per page and overall site traffic [6]. ​
+- Web Analytics: Enables website owners to track metrics like unique visitors, page views, and user demographics, providing insights into the number of visits per page and overall site traffic [7]. ​
 
-- App Analytics: Emphasizes event-based data, capturing specific user actions such as button clicks or feature usage, providing deeper insights into user behavior within the application [6].
+- App Analytics: Emphasizes event-based data, capturing specific user actions such as button clicks or feature usage, providing deeper insights into user behavior within the application [7].
 
 As an assessment tool, event-based analytics may not be essential unless the tool is publicly accessible; SEO would be more valuable for increasing visibility, while event-based tracking becomes useful if access is invite-only and user engagement needs optimization.
 </p>
@@ -444,15 +445,17 @@ Ensure all buttons and links have meaningful text, not just icons.
 
 [1]     J. S. Caballero and A. Walker, “Employability, work readiness and the role of higher education,” Studies in Higher Education, vol. 49, no. 1, 2024. [Online]. Available: https://www.tandfonline.com/doi/full/10.1080/07294360.2024.2366322
 
-[2]     REDF, “Job Readiness Assessment Tool,” REDF Workshop, 2024. [Online]. Available: https://redfworkshop.org/resource/job-readiness-assessment-tool/
+[2]     Douglas College, “CAEP 0300 - Career and Employment Preparation,” Douglas College, 2024. [Online]. Available: https://www.douglascollege.ca/course/caep-0300
 
-[3]     CareerForceMN, “Employment Readiness Assessment,” CareerForce, 2024. [Online]. Available: https://www.careerforcemn.com/employment-readiness/take
+[3]     REDF, “Job Readiness Assessment Tool,” REDF Workshop, 2024. [Online]. Available: https://redfworkshop.org/resource/job-readiness-assessment-tool/
 
-[4]     Gallup, “CliftonStrengths for Individuals,” Gallup, 2024. [Online]. Available: https://www.gallup.com/cliftonstrengths/en/home.aspx
+[4]     CareerForceMN, “Employment Readiness Assessment,” CareerForce, 2024. [Online]. Available: https://www.careerforcemn.com/employment-readiness/take
 
-[5]     Povio, “Pros and Cons of Responsive Web Apps vs Native Mobile Apps,” Povio Blog, 2024. [Online]. Available: https://povio.com/blog/pros-and-cons-of-responsive-web-apps-vs-native-mobile-apps
+[5]     Gallup, “CliftonStrengths for Individuals,” Gallup, 2024. [Online]. Available: https://www.gallup.com/cliftonstrengths/en/home.aspx
 
-[6]     Mixpanel, “What App Analytics Can Tell You About Your Product That Web Analytics Can’t,” Mixpanel Blog, 2024. [Online]. Available: https://mixpanel.com/blog/what-app-analytics-can-tell-you-about-your-product-that-web-analytics-cant/
+[6]     Povio, “Pros and Cons of Responsive Web Apps vs Native Mobile Apps,” Povio Blog, 2024. [Online]. Available: https://povio.com/blog/pros-and-cons-of-responsive-web-apps-vs-native-mobile-apps
+
+[7]     Mixpanel, “What App Analytics Can Tell You About Your Product That Web Analytics Can’t,” Mixpanel Blog, 2024. [Online]. Available: https://mixpanel.com/blog/what-app-analytics-can-tell-you-about-your-product-that-web-analytics-cant/
 
 </p>
 

@@ -98,71 +98,68 @@
 
 ## 1.1 Background  
 
-Natural disasters pose significant challenges for relief efforts worldwide. The newly formed International Disaster Response and Prevention Network (IDRPN) aims to address these challenges by creating fundraising campaigns for natural disaster recovery, managing resources during disasters, and facilitating the reunification of survivors with their families. Currently, there is no dedicated system in place to support its efforts, and existing solutions are insufficient in addressing issues such as:
+
 
 ### **1.1.1 Slow Response Times:**  
-Relief operations are delayed due to slow and disorganized planning. This can lead to response times extending from weeks to months.  
+
 
 ### **1.1.2 Poor Coordination:**  
-Natural disaster victims often struggle to communicate with rescue and relief teams because of overwhelmed communication systems and understaffed relief teams.  
+
 
 ### **1.1.3 Lack of Clear Procedures:**  
-Different organizations use inconsistent methods for reporting and verifying missing persons, leading to confusion, delays, and even mismatched reunifications.  
+
 
 
 ---
 
 ## 1.2 Business Opportunity  
 
-The growing frequency and severity of natural disasters presents an urgent need for more effective disaster relief solutions. The new system will solve the following business challenges:  
+
 
 ### **1.2.1 Slow Disaster Response Times:**  
-Wastage of resources and delay actions, ultimately causing financial losses.  
+
 
 ### **1.2.2 Preventable Threat to Human Safety:**  
-Stemming from inadequate coordination and preparedness.  
+
 
 ### **1.2.3 Limited Real-Time Information During Disasters:**  
-Impedes rescue teams' ability to prioritize decisions and makes it difficult for affected individuals to access critical updates quickly.  
 
-The typical customers of this platform will be government agencies that struggle with disorganized response teams and engaging donors for natural disaster fundraising efforts.  
+
+ 
 
 
 ---
 
 ## 1.3 Business Objectives  
 
-The following business objectives are listed in respective order, where the first one is the highest priority and the last is of least priority:  
+
 
 ### **1.3.1 Response Time Improvement:**  
-Reduce the time taken to assess and respond to a natural disaster by 50%. A faster process enables quicker response times and more efficient planning, which saves money by minimizing delays and resource waste.  
+
 
 ### **1.3.2 Provide Real-Time Updates:**  
-Shift from daily disaster relief updates to live monitoring. The pages should be updated every minute. This ensures all interested parties receive immediate updates, keeping them informed and better prepared for quick decision-making.  
 
-### **1.3.3 Reduce Fundraising Costs:**  
-Reduce staff involvement (hours spent) in fundraising campaigns by 60% within 3 months. This allows staff to focus on other critical relief efforts, such as coordinating rescue operations, managing shelters, or providing direct support to disaster victims. 
 
 ### **1.3.4 Improve Family Reunification:**  
-Enhance family reunification by improving the accuracy and effectiveness of missing person matches with AI, with a goal of achieving at least 80% correct pairings withing the first three months. This will lead to faster identification and higher success rates in reconnecting missing persons with their families.  
+
 
 ---
 
-## 1.4 Success Metrics  
+## 1.4 Success Metrics  (use quantitive statistics)
 
 The following success metrics are listed in respective order to the business objectives above:  
 
 ### **1.4.1 Response Time Improvement:**  
-Reduce the time taken to assess and respond to a natural disaster by 50%. The expected time depends on the nature and scale of the disaster. These baselines are determined by disaster reports from the World Health Organization (WHO) and Red Cross.  
+
 
 ### **1.4.2 Real-Time Updates:**  
-Ensure 95% of real-time updates are pushed every minute, with a 30-second margin of error, to maintain timely and accurate information flow.  
+
 
 ### **1.4.3 Reduce Fundraising Costs:**  
-Reduce the time staff spend creating fundraisers by 60% by ensuring that 100% of campaign fundraisers are launched on the website within two hours of disaster confirmation, as measured by system logs and fundraiser timestamps. 
+
 
 ### **1.4.4 Improve Family Reunification:**  
-Ensure that at least 80% of AI-generated matches correctly identify individuals based on their images within three months of their entry into the system. This metric is confirmed through matching verification by rescue workers.
+
 
 
 ---
@@ -187,44 +184,40 @@ By integrating AI-driven insights, the platform ensures a faster, more effective
 
 ## 2.1 Major Features  
 
-The AI-Assisted Disaster Relief system incorporates several advanced AI technologies designed to optimize disaster response and management:  
+
 
 ### **2.1.1 Real-Time Resource Management:**  
-This feature integrates real-time data from satellite imagery to ensure rapid and efficient allocation of rescue resources. Satellite imagery provides comprehensive visual assessments to identify and prioritize disaster-impacted areas, while social media offers up-to-the-minute updates on local conditions. By leveraging advanced AI analytics, the system evaluates the severity of incidents and determines the specific needs of each region, ensuring that resources are deployed precisely where they are needed most.
 
-A robust prioritization matrix underpins this process, taking into account factors such as urgency, resource availability, and potential impacts on recovery efforts. This strategic framework is designed to optimize rescue operations, enhance the efficiency of response teams, and ultimately improve the overall effectiveness of disaster management.
+
 
 ### **2.1.2 Family Reunification:**      
-The system enhances family reunification by streamlining the registration process, ensuring lost individuals are registered immediately after medical clearance and consent. Rescue workers upload facial images, and AI-assisted facial recognition scans the database for potential matches.
+
 
 ### **2.1.3 Automated Fundraising:**  
-Uses generative AI to create and run personalized fundraising campaigns by analyzing real-time disaster data and user location information, ensuring appeals are relevant to the current situation without relying on donor history or past giving patterns. The financial transactions are securely managed by a trusted third-party service, ensuring transparency and security. Donation advertisements are then displayed in the donation section of the app, allowing users to find and donate to campaigns.  
 
-These features are designed not only to respond to emergencies but also to prepare for and prevent future crises, thereby enhancing the resilience of vulnerable communities. 
+
+
 
 ---
 
 ## 2.2 Project Scope  
 
 ## 2.2.1 Software Description  
-This AI-powered platform is designed to revolutionize disaster management by providing real-time disaster assessments, optimizing resource distribution, improving early warning capabilities, and automating fundraising efforts.  
+ 
 
 ## Purpose  
-The software aims to enhance the efficiency and effectiveness of disaster response by integrating cutting-edge AI capabilities to improve decision-making, reduce response times, and streamline critical processes.  
 
 ## Benefits/Goals  
 
 ### Reduce Disaster Response Time  
-Significantly reduce the time for on-the-ground assessments, cutting down from several weeks to mere hours, enabling faster and more effective response strategies.  
+
 
 ### Enhance Update Frequency  
-Shift from periodic updates to a continuous, real-time flow of information about disaster developments and relief efforts, ensuring that stakeholders are always informed and can act swiftly.  
 
 ### Streamline Fundraising Efforts  
-Reduce the need for human intervention in fundraising activities by up to 60%, automating the majority of the fundraising lifecycle—from campaign initiation to fund collection and acknowledgment.  
 
 ## 2.2.2 Business Strategy Alignment  
-This project is in full alignment with IDRPN's long-term objectives of elevating global disaster preparedness and enhancing response capabilities. By integrating cutting-edge AI technologies, the platform significantly boosts operational efficiency and reduces the impact of disasters. It supports IDRPN’s core mission by delivering more rapid, effectively coordinated responses, thus accelerating recovery processes and improving resilience against future crises.  
+
 
 ---
 
@@ -234,21 +227,20 @@ This project is in full alignment with IDRPN's long-term objectives of elevating
 ### 2.3.1 Specific Disaster Types  
 
 #### Volcanic Eruptions  
-While these can be highly destructive, the initial focus is on more common natural disasters like wildfires and earthquakes. The complexities of volcanic eruptions (such as eruption prediction and specific regional impacts) will be addressed in future releases.  
+
 
 #### Pandemics  
-The system is primarily designed to manage natural disasters. Pandemics require a different set of resources and response strategies, which are outside the scope of this project’s current AI capabilities.  
+
 
 #### Man-Made Disasters (e.g., Industrial Accidents, Terrorism)  
-These types of disasters involve unique factors such as security concerns and response strategies that differ significantly from natural disasters, so they are excluded from the initial focus.  
+
 
 ### 2.3.2 Geographical Coverage Excluded  
 
 #### Regions Outside of East Asia, South Asia, and North America  
-The initial release will not support regions outside of these high-risk areas. Expanding coverage to other regions will be considered in future phases once the system has been fully tested and optimized for these areas.  
 
 ### 2.3.3 Language Availability Excluded  
-The system will support only the following languages: Mandarin Chinese, English, Hindi, Spanish, Bengali, and Japanese. No other languages will be included at this time due to resource constraints. Future updates may consider expanding language support to reach a broader audience.
+
 
   
 <br>
@@ -257,13 +249,13 @@ The system will support only the following languages: Mandarin Chinese, English,
 ---
 # 3.0 Context Description  
 
-The Context Description section provides a comprehensive overview of the environment in which the International Disaster Response and Prevention Network (IDRPN) Disaster Relief Platform will operate. It outlines the various user classes, their characteristics, the operating environment, design and implementation constraints, and the assumptions and dependencies that underpin the system’s functionality and deployment. This detailed understanding ensures that the platform is tailored to meet the specific needs of its diverse stakeholders while navigating the complexities inherent in global disaster response operations.  
+
 
 ---
 
 ## 3.1 User Classes and Characteristics  
 
-Understanding the different user classes and their unique characteristics is crucial for designing a system that effectively meets the needs of all stakeholders involved in disaster response and prevention. The following user classes have been identified for the IDRPN platform:  
+
 
 ---
 
@@ -338,27 +330,15 @@ The AI-Assisted Disaster Relief platform will operate on the organization’s ex
 
 ### 3.2.1 Hardware  
 
-- **40 application servers**: 64 vCPUs, 256GB RAM each  
-- **40 AI/ML inference servers**: 128 vCPUs, 1TB RAM, 8× A100 GPUs each  
-- **10 database servers**: 128 vCPUs, 1.5TB RAM  
-- **5 caching servers**: 64 vCPUs, 512GB RAM  
 
 ### 3.2.2 Software  
 
 The platform will be developed and deployed using the following software stack:  
 
-- **Application Framework**: React 
-- **Backend**: Node.js, Python (for AI and machine learning), Java (for real-time processing)  
-- **AI/ML Frameworks**: TensorFlow, PyTorch (for machine learning and AI-based predictions)  
-- **Database**: MySQL (for relational data management)  
-- **Real-Time Data Handling**: Kafka (for managing real-time messaging and updates)  
+
 
 ### 3.2.3 Operating Systems  
 
-The platform will run on **Linux-based operating systems**, with versions like **Ubuntu 20.04 LTS** or **CentOS 8**. These OS versions are stable, secure, and optimized for server environments. The development and deployment environments will be consistent across all servers to ensure compatibility.  
-
-This environment ensures **scalability, high performance, and reliability** for real-time disaster relief operations, with each software component carefully selected to meet the operational requirements of the platform.  
- 
 
 ---
 
@@ -366,135 +346,57 @@ This environment ensures **scalability, high performance, and reliability** for 
 
 ### 3.3.1 AI Model Constraints  
 
-- The system does not train AI models locally; instead, it relies on third-party AI services for disaster prediction, resource allocation, and user recognition.  
-- AI model customization is limited, as the system must work with pre-trained models provided by external vendors.  
-- Accuracy and performance depend on the quality of the external AI services. If an external model is biased, inaccurate, or slow, the system cannot directly improve it.  
-- Downtime or API failures from external AI providers may impact real-time disaster predictions or victim identification.  
+
 
 ### 3.3.2 Infrastructure Constraints  
 
-- The 40 application servers and 40 inference servers are used primarily for processing user requests and interacting with AI services, not for local model training.  
-- The system must handle high traffic during disaster scenarios, but real-time AI-based decision-making speed depends on external API response times.  
-- The architecture should support redundancy and failover mechanisms to prevent service disruption if an AI service is temporarily unavailable.  
 
 ### 3.3.3 Budget Constraints  
 
-- The total project budget cannot exceed $1,000,000 CAD.  
-- Cloud AI API costs may increase significantly during high usage (e.g., disaster events). The system must manage API calls efficiently to prevent excessive costs.  
-- Hardware constraints limit the use of on-premise servers for AI processing, reinforcing dependency on external cloud services.  
+
 
 ### 3.3.4 Time Constraints  
 
-- The MVP must be delivered by March 30, 2025, requiring a rapid integration with external AI models instead of developing custom AI solutions.  
-- AI service providers may introduce updates or deprecations, requiring frequent API adjustments within short timelines.  
-- AI model testing and validation may be time-consuming due to reliance on external datasets and APIs.  
+
 
 ### 3.3.5 Security and Privacy Constraints  
 
-- Sensitive data (e.g., personal details of disaster victims, or donors) must be encrypted (TLS in transit, AES at rest) to comply with privacy laws.  
-- AI model data sharing must be transparent and compliant with GDPR, PIPEDA, and other regulations, ensuring personal data is not misused by third-party providers.  
-- External AI models handling user recognition or disaster predictions must have strict access controls to prevent unauthorized use or data breaches.  
+
 
 ### 3.3.6 Offline Mode Limitations  
 
-- The system must support offline functionality in disaster zones, but real-time AI processing will not be available when connectivity is lost.  
-- Cached AI data (e.g., last known disaster risk levels) may be used temporarily, but updates will only sync once connectivity is restored.  
-- Satellite image processing and AI-driven resource allocation cannot function offline, limiting decision-making in isolated areas.  
 
 ### 3.3.7 External AI Model Limitations  
 
-- Disaster prediction models depend on third-party sources like NASA, ESA, or weather agencies, which may have delays or inaccuracies.  
-- User recognition models may have biases or fail under poor lighting, extreme conditions, or when dealing with diverse populations.  
-- AI-driven resource allocation models may struggle with real-world unpredictability (e.g., sudden influx of refugees, infrastructure failures).  
-- Fallback mechanisms (e.g., manual overrides for predictions) are required to handle AI failures or inaccuracies.  
- 
 ---
 
 ## 3.4 Assumptions and Dependencies  
 
 ### 3.4.1 Third-Party AI  
 
-**Assumption:** AI model providers will release regular updates while maintaining backward compatibility.  
-**Dependency:** The system depends on continuous AI improvements. If model updates introduce breaking changes, the project may require reengineering efforts.  
+
 
 
 ### 3.4.2 Infrastructure and Hosting  
 
-**Assumption:** The 40 application servers and 40 inference servers will be sufficient to handle peak disaster workloads.  
-**Dependency:** The system relies on cloud scaling capabilities. If more resources are needed, additional servers must be provisioned without exceeding the budget.  
-
-**Assumption:** Internet connectivity in disaster zones will be available at least in critical locations.  
-**Dependency:** The system depends on mobile networks, Starlink, or emergency satellite communications to function effectively. If internet access is cut off, real-time updates will be delayed or lost.  
 
 
 ### 3.4.3 Data Availability and Accuracy  
 
-**Assumption:** Data from NASA, ESA, NOAA, and other weather agencies will be accurate and frequently updated.  
-**Dependency:** The system depends on external data feeds for disaster prediction. If data updates are delayed, AI predictions may be unreliable.  
-
-**Assumption:** Government agencies will collaborate by sharing real-time data about affected regions and available resources.  
-**Dependency:** The project requires ongoing partnerships with these entities. If access is restricted or inconsistent, the system may be unable to track resource availability in real-time.  
 
 
 ### 3.4.4 Regulatory and Compliance Factors  
 
-**Assumption:** The system will comply with privacy regulations (GDPR, PIPEDA, etc.) and will not face unexpected restrictions on AI data processing.  
-**Dependency:** The project requires legal approval for user recognition and victim tracking. If regulations tighten or governments ban such AI applications, the project may need major redesigns or alternative solutions.  
-
-**Assumption:** Government agencies will support and approve AI-driven disaster response.  
-**Dependency:** The project relies on legal clearance for using AI models in disaster response. If governments withdraw support, the system’s adoption may be limited.  
 
 
 ### 3.4.5 Budget and Timeline Constraints  
 
-**Assumption:** The $1M budget will cover development, infrastructure, AI services, and maintenance.  
-**Dependency:** The project depends on cost-efficient cloud services and affordable AI licensing. If costs exceed expectations, the team may have to scale down features or seek additional funding.  
 
 
 ### 3.4.6 End-User Accessibility and Usage  
 
-**Assumption:** Target users (disaster response teams) will adopt the system and find it useful.  
-**Dependency:** The system requires training and onboarding for field workers. If users fail to adopt the system, the impact of the project will be limited.  
-
-**Assumption:** Users will have basic technical literacy to navigate the platform.  
-**Dependency:** If disaster response teams struggle with AI-driven tools, usability training must be provided, increasing the time-to-adoption.  
-
-**Assumption:** Mobile and satellite connectivity will be available in most disaster zones.  
-**Dependency:** If communication infrastructure fails, real-time updates may be disrupted, reducing the system’s effectiveness.  
-
----
-## 3.5 Glossary of Terms  
-
-| **Term / Abbreviation** | **Definition** |
-|-------------------------|--------------|
-| **AI-Assisted Disaster Relief** | A technology-driven approach to disaster response that leverages artificial intelligence to enhance efficiency, accuracy, and effectiveness in crisis management. |
-| **IDRPN** | International Disaster Response and Prevention Network: A global organization focused on natural disaster prevention, relief, and recovery using AI-based solutions. |
-| **Disaster Assessment** | The process of evaluating the impact and extent of a natural disaster to determine necessary response efforts. |
-| **Real-Time Monitoring** | Continuous tracking of disasters using AI to provide instant updates and situational awareness. |
-| **Resource Allocation** | AI-driven distribution of resources (food, water, medical aid) to affected areas based on priority and demand. |
-| **Predictive Analytics** | Use of AI to forecast disaster impacts, enabling proactive planning and intervention. |
-| **Cloud-Based Infrastructure** | Scalable remote computing environment for processing and storing disaster-related data. |
-| **Data Privacy and Security** | Compliance with regulations (GDPR, PIPEDA) to ensure ethical handling of user data. |
-| **Interoperability** | System’s ability to integrate and share data with regional/global disaster response networks. |
-| **Scalability** | The system’s capability to handle increased data and users during large-scale disasters. |
-| **Ethical AI Use** | Guidelines ensuring fairness, transparency, and lack of bias in AI-driven decision-making. |
-| **Offline Functionality** | Platform’s ability to operate in areas with limited/no internet connectivity. |
-| **Emergency Shelters** | Temporary housing locations optimized by AI based on real-time data. |
-| **AI Model Constraints** | Limitations due to reliance on third-party AI services for predictions and resource allocation. |
-| **Infrastructure Constraints** | Restrictions on server capabilities and real-time processing speeds. |
-| **Budget Constraints** | Financial limitations on hardware, cloud services, and AI licensing. |
-| **Time Constraints** | Project deadlines impacting AI integration and system deployment. |
-| **Security and Privacy Constraints** | Requirements for encryption and legal compliance in handling sensitive data. |
-| **External AI Model Limitations** | Risks from third-party AI dependencies (e.g., biases, delays, inaccuracies). |
-| **Third-Party AI Services** | External providers of AI models for tasks like disaster forecasting. |
-| **AI-Driven Fundraising** | Automated, personalized fundraising campaigns powered by AI. |
-| **Disaster Impact Reports** | AI-generated analyses of disaster severity, affected populations, and resource needs. |
-| **Automated Resource Distribution** | AI-assisted allocation of aid based on priority needs and availability. |
-| **AI-Assisted Family Reunification** | Use of AI to reconnect displaced individuals with their families. |
 
 
-
----
 ## 3.6 References  
 
 
@@ -513,87 +415,21 @@ Team 1. (2025). *AI-Assisted Disaster Relief: International Disaster Response an
 
 ---
 # 4.0 System Features
-This section outlines the key features of the system, focusing on the functionality that supports people during disaster response. Each feature is described in detail, including its purpose, priority, and specific functional requirements.
+
 
 ## 4.1 Family Reunification
-This section provides an overview of the family reunification feature, explaining its importance and prioritization within the system. It highlights how the feature supports rescue workers and families in locating missing persons efficiently.
+
 
 ### 4.1.1 Description and Priority
-Family reunification is one of the core features of the system, designed to help reconnect missing individuals with their families during and after a disaster. This feature leverages AI-driven facial recognition and survivor data registration to streamline the matching process and ensure rapid communication between rescue workers and family members.
+
 <br>
 - **Priority: High**
 
 ### 4.1.2 Functional Requirements
 
 #### 4.1.2.1 Survivor Registration
-**FR-1:** The system shall allow rescue workers to input survivor details, including full name (if known) or temporary ID (e.g., "Unknown_001"), age, gender, physical description and location found. 
- - Rationale: Capturing comprehensive survivor details is essential for effective tracking and family reunification. 
- - Backward Traceability: Derived from client meeting on January 22, 2025, where client emphasized the need for detailed survivor profiles. 
- - Forward Traceability: Verified by testing survivor registration workflows and ensuring all fields are captured and stored correctly.
-
-**FR-2:** The system shall allow rescue workers to mark fields as "Unknown" if information is unavailable. 
- - Rationale: In disaster scenarios, complete information may not always be available. This ensures flexibility in data collection without compromising the registration process. 
- - Backward Traceability: Derived from client meeting on January 23, 2025, where rescue workers highlighted the need for flexibility in data entry. 
- - Forward Traceability: Verified by testing incomplete form submissions and ensuring the system accepts "Unknown" entries without errors. 
-
-**FR-3:** The system shall allow rescue workers to capture or upload a clear facial image of the survivor. 
- - Rationale: Facial images are critical for AI-assisted family reunification and survivor identification. 
- - Backward Traceability: Derived from RFP Section 2 (Family Reunification) and designer meeting on January 27, 2025, where facial recognition was identified as a key feature. 
- - Forward Traceability: Verified by testing image upload functionality and ensuring images are stored securely and linked to the correct survivor profile. 
-
-**FR-4:** The system shall display a consent form for data sharing, allowing survivors to select "Yes" or "No" for sharing data with organizations and using facial recognition for matching. 
- - Rationale: Ensures compliance with privacy regulations and respects survivors' rights to control their data. 
- - Backward Traceability: Derived from RFP Section 2 (Family Reunification) and client meeting on January 22, 2025, where privacy concerns were discussed. 
- - Forward Traceability: Verified by testing consent form display and ensuring selections are recorded accurately in the database.
-
-**FR-5:** If consent is withdrawn post-registration, the system shall delete data along with facial images, halting further matching. 
- - Rationale: Ensures survivors can withdraw consent at any time, aligning with privacy regulations. 
- - Backward Traceability: Derived from client meeting on January 22, 2025, where consent withdrawal was discussed as a critical feature. 
- - Forward Traceability: Verified by testing consent withdrawal and ensuring data deletion and image removal. 
-
-#### 4.1.2.2 AI Matching and Notification
-
-**FR-6:** The system shall prioritize matches based on confidence scores. 
- - Rationale: Ensures the most likely matches are addressed first, improving efficiency. 
- - Backward Traceability: Derived from designer meeting on January 27, 2025, where match prioritization was identified as a key requirement. 
- - Forward Traceability: Verified by testing match prioritization logic.
-
-**FR-7:** The system shall flag low-confidence matches for manual review. 
- - Rationale: Ensures potential matches are not overlooked, even if confidence is low. 
- - Backward Traceability: Derived from client meeting on January 23, 2025, where manual review of low-confidence matches was requested. 
- - Forward Traceability: Verified by testing flagging of low-confidence matches.
-
-**FR-8:** The system shall send real-time notifications to the assigned rescue worker when a potential match is identified. 
- - Rationale: Ensures timely action on potential matches. 
- - Backward Traceability: Derived from RFP Section 2 (Real-Time Rescue and Resource Management) and client meeting on January 22, 2025, where real-time notifications were discussed. 
- - Forward Traceability: Verified by testing notification delivery.
-
-**FR-9:** Notifications shall include essential details (e.g., survivor ID, missing person’s name, confidence score). 
- - Rationale: Provides rescue workers with the necessary information to act on potential matches. 
- - Backward Traceability: Derived from client meeting on January 23, 2025, where detailed notifications were requested. 
- - Forward Traceability: Verified by testing notification content.
-
-**FR-10:** The system shall escalate notifications to a backup rescue worker if the primary worker is unavailable. 
- - Rationale: Ensures no potential match is overlooked due to unavailability of the primary worker. 
- - Backward Traceability: Derived from client meeting on January 22, 2025, where notification escalation was discussed. 
- - Forward Traceability: Verified by testing escalation logic.
-
-**FR-11:** The system shall allow the rescue worker to review and manage duplicate entries flagged by AI.
-- Rationale: Ensures data integrity and prevents redundant rescue efforts by providing human verification of AI-identified duplicates.
-- Backward Traceability: Derived from client meeting on March 18, 2025, where duplicate entry management was discussed.
-- Forward Traceability: Verified by testing the duplicate review and resolution process.
 
 #### 4.1.2.3 Survivor Status Management 
-
-**FR-12:** The system shall allow rescue workers to update survivor status (e.g., "Unmatched" or "Matched"). 
- - Rationale: Provides a clear overview of survivor statuses for rescue teams. 
- - Backward Traceability: Derived from client meeting on January 22, 2025, where status management was identified as a key requirement. 
- - Forward Traceability: Verified by testing status update functionality.
-
-**FR-13:** The system shall allow a friend or family member to report a missing person by entering the required details (name, age, gender, last seen location, image, and their own contact information) through a simple form. 
- - Rationale: Enables quick reporting of missing persons, accelerating the reunification process. 
- - Backward Traceability: Derived from RFP Section 2 (Family Reunification) and client meeting on January 23, 2025, where missing person reporting was discussed. 
- - Forward Traceability: Verified by testing missing person report submission. 
  
 ### 4.1.3 Use Cases for Family Reunification
 
@@ -610,27 +446,14 @@ Family Reunification Use Case Diagram
 This use case diagram represents the **Family Reunification** process, where various actors participate in identifying and reuniting lost individuals with their families after a disaster. The system leverages AI-based facial recognition to facilitate the matching process efficiently.
 
 ##### **Actors**
-- **Survivor**: A recovered individual who provides or withdraws consent for AI-based identification.
-- **Rescue Worker**: A staff member responsible for registering survivors, updating their status, reviewing duplicate entries, and handling notifications.
-- **Friend/Family Member**: A person who reports a missing individual.
-- **Backup Rescue Worker**: A supporting staff member who assists in case of escalated notifications or additional verification requirements.
+
 
 ##### **Key Use Cases**
-- **Provide Consent**: The survivor consents to the use of AI facial recognition for identification.
-- **Withdraw Consent**: The survivor revokes permission, stopping further use of AI matching.
-- **Register Survivor**: A rescue worker registers a recovered individual into the system.
-  - *Includes*: **Capture/Upload Facial Image** – A required step to ensure AI matching can be performed.
-  - *Extends*: **Mark Fields as Unknown** – If certain details about the survivor are unavailable.
-- **Flag Low-Confidence Matches**: A rescue worker reviews and flags AI matches with insufficient confidence scores for further verification.
-- **Update Survivor Status**: A rescue worker updates the status of a registered survivor (e.g., reunited, still missing, pending verification).
-- **Review Duplicate Entries**: The system or rescue worker checks for duplicate registrations to avoid redundancy.
-- **Receive Real-Time Notification**: The rescue worker gets notified when a match is found.
-- **Report Missing Person**: A friend or family member reports a missing individual to the system.
-- **Escalate Notification**: If necessary, a backup rescue worker handles urgent or complex cases.
+
 
 ##### **Relationships**
-- **Includes**: The **Capture/Upload Facial Image** use case is a mandatory step when registering a survivor.
-- **Extends**: The **Mark Fields as Unknown** use case applies when certain details are unavailable.
+- **Includes**:
+- **Extends**: 
 
 ---
 

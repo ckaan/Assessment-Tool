@@ -1,9 +1,9 @@
-<h1 align="center">Fortify | IDRPN</h1>
-<h3 align="center">AI-Assisted Disaster Relief</h3>
-<h4 align="center">International Disaster Response<br>and Prevention Network</h4>
+<h1 align="center">Assessment Tool </h1>
+<br>
+<h4 align="center">CanAssist - Univeristy Of Victoria</h4>
 <br>
 <h1 align="center">Requirements Document<br></h1>
-<h3 align="center">March 30, 2025</h3>
+<h3 align="center">March 31, 2025</h3>
 
 <br>
 <br>
@@ -14,23 +14,8 @@
 
 | **Name**                              | **Date**    | **Reason for Changes**                          | **Version** |  
 |---------------------------------------|-------------|------------------------------------------------|-------------|  
-| **Requirements Document Draft**       | 2025-01-29  | Initial draft of core requirements              | 1.0         |  
-| **Internal Review**                   | 2025-01-30  | Revised based on team feedback                 | 1.1         |  
-| **Stakeholder Feedback**              | 2025-01-31  | Incorporated stakeholder feedback              | 1.2         |  
-| **Technical Review**                  | 2025-02-01  | Updated system design and AI details           | 1.3         |  
-| **Review and Formatting**       | 2025-02-02  | Fixed formatting and inconsistencies           | 1.4         |  
-| **First Version**                     | 2025-02-02  | Approved first version for distribution        | 2.0         |  
-| **Document Evaluation Feedback**      | 2025-02-06  | Improved clarity based on feedback             | 2.1         |  
-| **Client Feedback**                   | 2025-02-08  | Adjusted business objectives and metrics       | 2.2         |  
-| **Corrected Feedback from Previous Iteration** | 2025-02-10 | Resolved issues from prior feedback            | 2.3         |  
-| **Completion of Outstanding Items**   | 2025-02-12  | Finalized all pending tasks                    | 2.4         |  
-| **Second Version**          | 2025-02-15  | Finalized Part 2 with all feedback incorporated | 3.0         |
-| **Corrected Feedback from Previous Iteration** | 2025-02-25 | Resolved issues from prior feedback            | 3.1         |
-| **Completion of Outstanding Items**   | 2025-03-03  | Finalized all pending tasks                    | 3.2         | 
-| **Review and Formatting**       | 2025-03-07  | Fixed formatting and inconsistencies           | 3.3         |  
-| **Final Version for Part 3**          | 2025-03-09  | Finalized Part 3 with all feedback incorporated | 4.0         |
-| **Client Feedback**                   | 2025-03-18  | Adjusted prototypes and User Stories       | 4.1        |  
-| **Corrected Feedback from Previous Iteration** | 2025-03-19  | Finalized Part 4 with all feedback incorporated    | 4.2  |  
+| **Requirements Document Draft**       | 2025-03-29  | Initial draft of core requirements              | 1.0         |  
+
 
 <br>
 

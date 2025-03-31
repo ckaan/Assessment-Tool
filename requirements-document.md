@@ -182,16 +182,39 @@ The new system will:
 
 ## 2.1 Major Features  
 
+### **2.1.1 Calculating Category Averages:**  
+
+For each section, calculate the average score by adding the numbers and dividing by the total number of questions:
+●	Community and Support Networks: Q1–7
+●	Social and Cultural Learning: Q8–14
+●	Learning Preferences: Q15–21
+●	Motivation and Problem-Solving: Q22–28
 
 
-### **2.1.1 Real-Time Resource Management:**  
+
+
+### **2.1.2 Plotting on Quadrant Graphs:**      
+
+Each category corresponds to two axes: <br>
+●	Community and Support Networks: (X) Independent ↔ High Support Needs, (Y) Natural Supports ↔ External Supports<br>
+●	Social and Cultural Learning: (X) Individual ↔ Collective, (Y) Relational Learning ↔ Structured Learning <br>
+●	Learning Preferences: (X) Hands-On ↔ Passive, (Y) Structured ↔ Flexible <br>
+●	Motivation and Problem-Solving: (X) Analytical ↔ Intuitive, (Y) Intrinsic ↔ Extrinsic <br>
+
+Plot the participant’s average score for each axis on a four-quadrant graph.
 
 
 
-### **2.1.2 Family Reunification:**      
 
 
-### **2.1.3 Automated Fundraising:**  
+### **2.1.3 Summary Interpretation:**  
+Compare their quadrant placement to the Summaries of Findings to offer personalized recommendations.<br>
+
+●	Quadrant 1: Strengths in structured environments, thrives with external supports, benefits from clear guidance. <br>
+●	Quadrant 2: Independent learner, prefers flexibility, values relational and self-directed learning. <br>
+●	Quadrant 3: Thrives in collaborative and community-based settings, enjoys open-ended discussions and shared learning. <br>
+●	Quadrant 4: High adaptability, strong problem-solving skills, balances structure with self-guided exploration. <br>
+
 
 
 

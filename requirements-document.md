@@ -25,8 +25,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;1.1 [Background](#11-background)  
 &nbsp;&nbsp;&nbsp;&nbsp;1.2 [Business Opportunity](#12-business-opportunity)  
 &nbsp;&nbsp;&nbsp;&nbsp;1.3 [Business Objectives](#13-business-objectives)  
-&nbsp;&nbsp;&nbsp;&nbsp;1.4 [Success Metrics](#14-success-metrics)  
-&nbsp;&nbsp;&nbsp;&nbsp;1.5 [Product Vision Statement](#15-product-vision-statement)  
+&nbsp;&nbsp;&nbsp;&nbsp;1.4 [Product Vision Statement](#15-product-vision-statement)  
 
 2.0 [Scope and Limitations](#20-scope-and-limitations)  
 &nbsp;&nbsp;&nbsp;&nbsp;2.1 [Major Features](#21-major-features)  
@@ -135,56 +134,45 @@ Currently, there is a scarcity of online job readiness tools that offer customiz
 
 
 ### **1.2.3 Enhance Organizational Decision-Making:**  
-By sharing assessment results with organizations and institutions, the tool facilitates informed decision-making in recruitment, training, and career development processes. Employers can identify candidates who not only possess the necessary technical skills but also fit well within the company's culture and values. This strategic alignment can lead to improved employee performance and retention.
+By sharing assessment results with organizations and institutions, the tool facilitates informed decision-making in recruitment, training, and career development processes. Employers can identify candidates who not only possess the necessary technical skills but also fit well within the company's culture and values. This strategic alignment can lead to improved employee performance and satisfaction.
 
 
 ---
-
 ## 1.3 Business Objectives  
 
+### **1.3.1 Job Readiness Over Time:**  
+Let the instutions or organizations monitor changes in readiness levels of a candidate before and after workshops, internships, or academic terms, which is achieved by using the quadrant-based scoring system and category averages for measurable tracking.  
 
 
-### **1.3.1 Response Time Improvement:**  
+### **1.3.2 Provide Support Services:**  
+Use quadrant placement and summary interpretations to offer recommendations. Based on a participant’s profile, the tool can recommend specific training modules.
 
 
-### **1.3.2 Provide Real-Time Updates:**  
+### **1.3.3 Visual Decision-Making:**  
+At the end, provide with easy-to-interpret 4 quadrant visualizations and summaries, supporting quick and consistent decision-making around program placement.
 
 
-### **1.3.4 Improve Family Reunification:**  
+### **1.3.4 Legal and Data Protection Compliance:**  
+Ensure compliance with British Columbia's Personal Information Protection Act (PIPA) and other relevant laws through anonymized data processing, secured storage, and permission-based result sharing with institutions or advisors.
 
 
----
-
-## 1.4 Success Metrics  (use quantitive statistics)
-
-The following success metrics are listed in respective order to the business objectives above:  
-
-### **1.4.1 Response Time Improvement:**  
-
-
-### **1.4.2 Real-Time Updates:**  
-
-
-### **1.4.3 Reduce Fundraising Costs:**  
-
-
-### **1.4.4 Improve Family Reunification:**  
 
 
 
 ---
 
-## 1.5 Product Vision Statement  
+## 1.4 Product Vision Statement  
 
-**IDRPN’s AI-powered disaster response platform** aims to revolutionize disaster relief and recovery by leveraging cutting-edge artificial intelligence.  
+**The Job Readiness Assessment Tool** is visually driven platform designed to evaluate and support individuals' preparedness for the workplace.
+
 
 The new system will:  
-- Provide real-time disaster assessment
-- Optimize resource distribution  
-- Reunite missing persons with family members 
-- Automate critical fundraising efforts  
 
-By integrating AI-driven insights, the platform ensures a faster, more effective, and more coordinated response to natural disasters.  
+-Deliver personalized readiness profiles using quadrant-based visualizations
+-Track developmental progress over time through repeat assessments
+-Recommend targeted support services based on individual learning and motivational styles
+-Facilitate clear, ethical sharing of results with institutions or advisors, while remaining fully compliant with PIPA's data protection regulations
+
  
 
 <br>

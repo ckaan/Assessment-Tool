@@ -168,10 +168,10 @@ Ensure compliance with British Columbia's Personal Information Protection Act (P
 
 The new system will:  
 
--Deliver personalized readiness profiles using quadrant-based visualizations
--Track developmental progress over time through repeat assessments
--Recommend targeted support services based on individual learning and motivational styles
--Facilitate clear, ethical sharing of results with institutions or advisors, while remaining fully compliant with PIPA's data protection regulations
+-Deliver personalized readiness profiles using quadrant-based visualizations <br>
+-Track developmental progress over time through repeat assessments <br>
+-Recommend targeted support services based on individual learning and motivational styles <br>
+-Facilitate clear, ethical sharing of results with institutions or advisors, while remaining fully compliant with PIPA's data protection regulations <br>
 
  
 

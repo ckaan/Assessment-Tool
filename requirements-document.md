@@ -106,6 +106,7 @@ The assessment supports inclusive practices by recognizing different learning st
 Support effective decision-making by assessing individuals’ preparedness in relation to learning or workplace expectations, ensuring alignment with relevant skill and behavioral criteria.
 
 
+
 ### **1.1.2 Alignment with Organizational and Industry Goals:**  
 Score candidates based on alignment with required skills, attitudes, and work ethics that reflect organizational and industry goals
 
@@ -184,11 +185,11 @@ The new system will:
 
 ### **2.1.1 Calculating Category Averages:**  
 
-For each section, calculate the average score by adding the numbers and dividing by the total number of questions:
-●	Community and Support Networks: Q1–7
-●	Social and Cultural Learning: Q8–14
-●	Learning Preferences: Q15–21
-●	Motivation and Problem-Solving: Q22–28
+For each section, calculate the average score by adding the numbers and dividing by the total number of questions: <br>
+●	Community and Support Networks: Q1–7 <br>
+●	Social and Cultural Learning: Q8–14 <br> 
+●	Learning Preferences: Q15–21 <br> 
+●	Motivation and Problem-Solving: Q22–28 <br> 
 
 
 

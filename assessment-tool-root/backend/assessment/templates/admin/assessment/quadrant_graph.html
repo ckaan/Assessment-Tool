@@ -1,0 +1,65 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<h2>{{ title }}</h2>
+
+<canvas id="chart" width="600" height="600" style="border:1px solid #ccc; margin-bottom: 20px;"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const data = {{ coords|safe }};
+
+const datasets = Object.entries(data).map(([label, point]) => ({
+  label: label,
+  data: [{ x: point.x, y: point.y }],
+  backgroundColor: 'rgba(54, 162, 235, 0.7)',
+  pointRadius: 6
+}));
+
+new Chart(document.getElementById('chart'), {
+  type: 'scatter',
+  data: { datasets },
+  options: {
+    plugins: {
+      title: {
+        display: true,
+        text: 'Quadrant Results',
+        font: {
+          size: 18
+        }
+      },
+      legend: {
+        position: 'bottom'
+      }
+    },
+    scales: {
+      x: {
+        min: 1,
+        max: 5,
+        title: {
+          display: true,
+          text: 'X Axis (varies by category)'
+        },
+        grid: {
+          drawOnChartArea: true,
+          color: ctx => ctx.tick.value === 3 ? '#999' : '#ddd'  // midline
+        }
+      },
+      y: {
+        min: 1,
+        max: 5,
+        title: {
+          display: true,
+          text: 'Y Axis (varies by category)'
+        },
+        grid: {
+          drawOnChartArea: true,
+          color: ctx => ctx.tick.value === 3 ? '#999' : '#ddd'  // midline
+        }
+      }
+    }
+  }
+});
+</script>
+{% endblock %}
+
+

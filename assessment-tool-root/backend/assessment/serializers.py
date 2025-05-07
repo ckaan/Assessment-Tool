@@ -1,15 +1,17 @@
 from rest_framework import serializers
 from .models import AssessmentTaker, AssessmentResponse
 
-class AssessmentTakerSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = AssessmentTaker
-        fields = '__all__'
-
 class AssessmentResponseSerializer(serializers.ModelSerializer):
     class Meta:
         model = AssessmentResponse
         exclude = ['taker']  # ✅ Don't require taker in nested input
+
+class AssessmentTakerSerializer(serializers.ModelSerializer):
+    responses = AssessmentResponseSerializer(many=True, read_only=True)
+
+    class Meta:
+        model = AssessmentTaker
+        fields = ['id', 'name', 'email', 'submitted_at', 'responses'] 
 
 class FullAssessmentSerializer(serializers.ModelSerializer):
     responses = AssessmentResponseSerializer(many=True)

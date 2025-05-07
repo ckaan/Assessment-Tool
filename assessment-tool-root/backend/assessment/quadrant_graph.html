@@ -1,0 +1,123 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<h2>{{ title }}</h2>
+
+<style>
+  .graph-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  }
+  .chart-box {
+    flex: 1 1 45%;
+    max-width: 45%;
+    min-width: 300px;
+  }
+  .full-width {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+</style>
+
+<div class="graph-wrapper">
+  <!-- Main Quadrant Graph -->
+  <div class="chart-box full-width">
+    <h3>Overall Quadrant Graph</h3>
+    <canvas id="overviewChart"></canvas>
+  </div>
+
+  <!-- Per-category Charts -->
+  {% for cat in ['Community and Support Networks', 'Social and Cultural Learning', 'Learning Preferences', 'Motivation and Problem-Solving'] %}
+    <div class="chart-box">
+      <h4>{{ cat }}</h4>
+      <canvas id="{{ cat|slugify }}Chart"></canvas>
+    </div>
+  {% endfor %}
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const coords = {{ coords|safe }};
+
+// Prepare main overview chart data (with meaningful line connection)
+const orderedCategories = [
+  'Community and Support Networks',
+  'Social and Cultural Learning',
+  'Learning Preferences',
+  'Motivation and Problem-Solving'
+];
+const lineData = orderedCategories.map(cat => ({
+  x: coords[cat].x,
+  y: coords[cat].y
+}));
+// Optionally close the loop
+lineData.push(lineData[0]);
+
+new Chart(document.getElementById('overviewChart'), {
+  type: 'scatter',
+  data: {
+    datasets: [
+      {
+        label: 'Quadrant Path',
+        data: lineData,
+        backgroundColor: 'rgba(54, 162, 235, 0.6)',
+        borderColor: 'rgba(54, 162, 235, 1)',
+        showLine: true,
+        fill: false,
+        tension: 0.2
+      }
+    ]
+  },
+  options: {
+    responsive: true,
+    plugins: {
+      title: { display: true, text: 'Quadrant Overview' }
+    },
+    scales: {
+      x: {
+        min: 1,
+        max: 5,
+        title: { display: true, text: 'X Axis (Varies per Category)' }
+      },
+      y: {
+        min: 1,
+        max: 5,
+        title: { display: true, text: 'Y Axis (Varies per Category)' }
+      }
+    }
+  }
+});
+
+// Small graphs for each category (plot X and Y separately)
+for (const [cat, point] of Object.entries(coords)) {
+  const ctx = document.getElementById(cat.toLowerCase().replace(/\s+/g, '-') + 'Chart');
+  if (!ctx) continue;
+
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['X Axis', 'Y Axis'],
+      datasets: [{
+        label: cat,
+        data: [point.x, point.y],
+        backgroundColor: ['rgba(255, 99, 132, 0.6)', 'rgba(75, 192, 192, 0.6)'],
+        borderColor: ['rgba(255,99,132,1)', 'rgba(75,192,192,1)'],
+        borderWidth: 1
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        title: { display: false }
+      },
+      scales: {
+        y: { beginAtZero: true, max: 5 }
+      }
+    }
+  });
+}
+</script>
+{% endblock %}
+
+

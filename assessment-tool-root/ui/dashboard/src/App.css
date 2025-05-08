@@ -1,0 +1,41 @@
+
+.dashboard-container {
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  .charts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.chart-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.scatter-card {
+  grid-column: span 1;
+}
+@media (min-width: 1024px) {
+  .scatter-card {
+    grid-column: span 2;
+  }
+}
+
+.chart-card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+

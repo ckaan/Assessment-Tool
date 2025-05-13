@@ -25,6 +25,8 @@ import {
   Scatter as ReScatter
 } from 'recharts';
 import './App.css';
+import Home from './Home.jsx';
+import Settings from './Settings.jsx';
 
 // register Chart.js components + plugin
 ChartJS.register(
@@ -152,12 +154,13 @@ export default function App() {
         <aside className="sidebar">
           <nav className="nav-buttons">
             {[ 
-              { key:'home', label:'Home', action:()=>window.location.href='/admin/' },
+              { key:'home',     label:'Home' },
               { key:'quadrant', label:'Quadrant' },
               { key:'compare', label:'Compare Axes' },
               { key:'slp', label:'Social vs Learning' },
               { key:'cm', label:'Community vs Motivation' },
-              { key:'summary', label:'Summary' }
+              { key:'summary', label:'Summary' },
+              +  { key:'settings', label:'Settings' },
             ].map(b=>(
               <button key={b.key} className={view===b.key?'active':''} onClick={b.action||(()=>setView(b.key))}>{b.label}</button>
             ))}
@@ -169,6 +172,7 @@ export default function App() {
           </div>
         </aside>
         <main className="main-content">
+          {view === 'home'     && <Home />}
           {view==='quadrant' && <Scatter data={scatterData} options={scatterOptions}/>}  
           {view==='compare'  && <Line data={lineData} options={lineOptions}/>}          
           {view==='slp'      && <Line data={{ labels:['Dim 1','Dim 2'], datasets:[{ label:'Social', data:[coords[ORDER[1]]?.x, coords[ORDER[1]]?.y], borderColor:'#36a2eb', fill:false},{ label:'Learning', data:[coords[ORDER[2]]?.x, coords[ORDER[2]]?.y], borderColor:'#ff9f40', fill:false}] }} options={lineOptions}/>}  
@@ -183,6 +187,7 @@ export default function App() {
                   {item.tips.length > 0 && (
                     <ul className="response-tips">
                       {item.tips.map((tip, idx)=><li key={idx}>{tip}</li>)}
+                      {view === 'settings' && <Settings />}
                     </ul>
                   )}
                 </article>

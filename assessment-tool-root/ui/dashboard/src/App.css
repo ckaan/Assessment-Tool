@@ -155,3 +155,34 @@ html,
   white-space: nowrap;
 }
 
+
+.home-view,
+.settings-view {
+  padding: 1.5rem;
+}
+.recent-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.recent-list li {
+  margin-bottom: .5rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: .25rem;
+}
+.settings-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.settings-menu li {
+  margin: .5rem 0;
+}
+.settings-menu a {
+  color: #1e88e5;
+  text-decoration: none;
+}
+.settings-menu a:hover {
+  text-decoration: underline;
+}
+

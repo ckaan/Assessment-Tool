@@ -10,6 +10,12 @@ from .serializers import (
 )
 from .utils import calculate_category_averages, calculate_quadrant_coordinates
 
+from django.views.generic import TemplateView
+
+class DashboardView(TemplateView):
+    template_name = "dashboard/index.html"
+
+
 class AssessmentTakerViewSet(viewsets.ModelViewSet):
     """
     list / retrieve / create / update / destroy takers,
@@ -35,23 +41,26 @@ class SubmitAssessmentView(generics.CreateAPIView):
 
 
 class AssessmentResultsView(APIView):
-    """
-    GET /api/takers/<taker_id>/results/
-    returns the name, email, category averages and quadrant coords
-    """
     def get(self, request, taker_id):
         try:
             taker = AssessmentTaker.objects.get(pk=taker_id)
+            averages   = calculate_category_averages(taker.responses.all())
+            coordinates= calculate_quadrant_coordinates(taker.responses.all())
+            # ← NEW: pull out question_id + response_value
+            responses = list(
+                taker.responses.values('question_id', 'response_value')
+            )
+            data = {
+                "name":                 taker.name,
+                "email":                taker.email,
+                "category_averages":    averages,
+                "quadrant_coordinates": coordinates,
+                "responses":            responses,   # ← here
+            }
+            return Response(data)
         except AssessmentTaker.DoesNotExist:
-            return Response({"error": "Taker not found"}, status=status.HTTP_404_NOT_FOUND)
+            return Response(
+                {"error": "Taker not found"}, status=status.HTTP_404_NOT_FOUND
+            )
 
-        averages    = calculate_category_averages(taker.responses.all())
-        coordinates = calculate_quadrant_coordinates(taker.responses.all())
-        data = {
-            "name":               taker.name,
-            "email":              taker.email,
-            "category_averages":  averages,
-            "quadrant_coordinates": coordinates,
-        }
-        return Response(data, status=status.HTTP_200_OK)
 

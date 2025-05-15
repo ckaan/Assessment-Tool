@@ -11,10 +11,7 @@ export default function Settings() {
           <a href="/admin/auth/user/">User Accounts</a>
         </li>
         <li>
-          <a href="/admin/auth/group/">Roles &amp; Groups</a>
-        </li>
-        <li>
-          <a href="/admin/assessment/assessmenttaker/">Assessments (raw)</a>
+          <a href="/admin/assessment/assessmenttaker/">User Search</a>
         </li>
         {/* add any other django-admin URLs you need */}
       </ul>

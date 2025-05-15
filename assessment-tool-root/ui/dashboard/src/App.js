@@ -43,7 +43,14 @@ ChartJS.register(
 
 export default function App() {
   // include responses for customized summary
-  const { coords = {}, averages = {}, responses = [] } = window.assessmentData || {};
+  
+  const [apiData, setApiData]       = useState(window.assessmentData || {});
+  const [hasSelection, setHasSelection] = useState(false);
+
+  
+  const { coords = {}, averages = {}, responses = [] } =
+    hasSelection ? apiData : (window.assessmentData || {});
+    
   const ORDER = [
     'Community and Support Networks',
     'Social and Cultural Learning',
@@ -102,14 +109,39 @@ export default function App() {
     else if (x < 3 && y >= 3) quadrant = 2;
     else if (x < 3 && y < 3) quadrant = 3;
     else if (x >= 3 && y < 3) quadrant = 4;
-    return { category: cat, quadrant, text: quadrantText[quadrant], tips: responseTips[cat] };
+    return {
+      category: cat,
+      quadrant,
+      text: quadrantText[quadrant],
+      tips: responseTips[cat]   
+    };
   });
 
   // Navigation state
-  const [view, setView] = useState('quadrant');
+  const [view, setView] = useState('home');
+  
+  const handleSelect = (takerId) => {
+    fetch(`/api/results/${takerId}/`)
+      .then(res => res.ok ? res.json() : Promise.reject(res.statusText))
+      .then(json => {
+        setApiData({
+          coords:               json.quadrant_coordinates,
+          averages:             json.category_averages,
+          responses:            json.responses  // if you included that
+        });
+        setHasSelection(true);
+        setView('quadrant');
+      })
+      .catch(err => {
+        console.error(err);
+        alert("Failed to load that assessment");
+      });
+  };
+
 
   // Chart.js scatter
-  const scatterData = {
+  const scatterData = 
+  {
     datasets: [
       { label: 'Horizontal', type: 'line', data: [{ x:1, y:3 }, { x:5, y:3 }], borderColor:'#999', pointRadius:0, order:0 },
       { label: 'Vertical', type: 'line', data: [{ x:3, y:1 }, { x:3, y:5 }], borderColor:'#999', pointRadius:0, order:0 },
@@ -119,7 +151,7 @@ export default function App() {
   const scatterOptions = {
     responsive:true,
     plugins:{ title:{ display:true, text:'Quadrant Overview' }, tooltip:{ callbacks:{ label:ctx=>{ if(ctx.dataset.type!=='scatter') return null; const idx=ctx.dataIndex; const cat=ORDER[idx]; const p=ctx.dataset.data[idx]; return `${cat}: (${p.x.toFixed(2)}, ${p.y.toFixed(2)})`; }}}, datalabels:{} },
-    scales:{ x:{ type:'linear', min:1, max:5, title:{ display:true, text:'Dimension 1', tooltip:'Independent ↔ High Support Needs' } }, y:{ min:1, max:5, title:{ display:true, text:'Dimension 2', tooltip:'Natural Supports ↔ External Supports' } } }
+    scales:{ x:{ type:'linear', min:1, max:5, title:{ display:true, text:'Independent ↔ High Support Needs', tooltip:'Independent ↔ High Support Needs' } }, y:{ min:1, max:5, title:{ display:true, text:'Natural Supports ↔ External Supports', tooltip:'Natural Supports ↔ External Supports' } } }
   };
 
   // Chart.js line
@@ -160,9 +192,17 @@ export default function App() {
               { key:'slp', label:'Social vs Learning' },
               { key:'cm', label:'Community vs Motivation' },
               { key:'summary', label:'Summary' },
-              +  { key:'settings', label:'Settings' },
+              { key:'settings', label:'Settings' },
             ].map(b=>(
-              <button key={b.key} className={view===b.key?'active':''} onClick={b.action||(()=>setView(b.key))}>{b.label}</button>
+              <button
+                key={b.key}
+                className={view===b.key ? 'active' : ''}
+               onClick={b.action||(() => setView(b.key))}
+                // ❌ disable everything but Home/Settings until selection
+                disabled={!hasSelection && !['home','settings'].includes(b.key)}
+              >
+                {b.label}
+              </button>
             ))}
           </nav>
           <div className="sidebar-info">
@@ -172,28 +212,88 @@ export default function App() {
           </div>
         </aside>
         <main className="main-content">
-          {view === 'home'     && <Home />}
-          {view==='quadrant' && <Scatter data={scatterData} options={scatterOptions}/>}  
+          {view==='home'     && <Home onSelect={handleSelect} />}
+           {view==='quadrant' && (
+            <ResponsiveContainer width="100%" height={400}>
+              <ScatterChart>
+                <CartesianGrid strokeDasharray="3 3" />
+                <XAxis
+                  type="number"
+                  dataKey="x"
+                  domain={[1, 5]}
+                  label={{ value: 'Dimension 1', position: 'insideBottom' }}
+                  allowDataOverflow
+                />
+                <YAxis
+                  type="number"
+                  dataKey="y"
+                  domain={[1, 5]}
+                  label={{ value: 'Dimension 2', angle: -90, position: 'insideLeft' }}
+                  allowDataOverflow
+                />
+                {/* quadrant divider lines */}
+                <ReferenceLine x={3} stroke="#999" strokeDasharray="5 5" />
+                <ReferenceLine y={3} stroke="#999" strokeDasharray="5 5" />
+
+                <ReScatter
+                  name="Participant"
+                  data={ORDER.map(cat => ({
+                    x: coords[cat]?.x,
+                    y: coords[cat]?.y,
+                    category: cat
+                  }))}
+                  fill="var(--accent-color)"
+                  shape="circle"
+                />
+
+                <ReTooltip
+                  cursor={{ strokeDasharray: '3 3' }}
+                  formatter={(value, name, props) => {
+                    const { payload } = props;
+                    return [`(${payload.x.toFixed(2)}, ${payload.y.toFixed(2)})`, payload.category];
+                  }}
+                />
+                <ReLegend verticalAlign="top" height={36} />
+              </ScatterChart>
+            </ResponsiveContainer>
+          )}
           {view==='compare'  && <Line data={lineData} options={lineOptions}/>}          
           {view==='slp'      && <Line data={{ labels:['Dim 1','Dim 2'], datasets:[{ label:'Social', data:[coords[ORDER[1]]?.x, coords[ORDER[1]]?.y], borderColor:'#36a2eb', fill:false},{ label:'Learning', data:[coords[ORDER[2]]?.x, coords[ORDER[2]]?.y], borderColor:'#ff9f40', fill:false}] }} options={lineOptions}/>}  
           {view==='cm'       && <Line data={{ labels:['Dim 1','Dim 2'], datasets:[{ label:'Community', data:[coords[ORDER[0]]?.x, coords[ORDER[0]]?.y], borderColor:'#9966ff', fill:false},{ label:'Motivation', data:[coords[ORDER[3]]?.x, coords[ORDER[3]]?.y], borderColor:'#ff6384', fill:false}] }} options={lineOptions}/>}  
-          {view==='summary' && (
-            <section className="summary-section">
-              <h2>Summary Interpretation</h2>
-              {summaryData.map(item=>(
-                <article key={item.category} className="summary-article">
-                  <h3>{item.category} (Quadrant {item.quadrant})</h3>
-                  <p>{item.text}</p>
-                  {item.tips.length > 0 && (
-                    <ul className="response-tips">
-                      {item.tips.map((tip, idx)=><li key={idx}>{tip}</li>)}
-                      {view === 'settings' && <Settings />}
-                    </ul>
-                  )}
-                </article>
-              ))}
-            </section>
-          )}
+          {view === 'summary' && (
+  <section className="summary-section">
+    <h2>Summary Interpretation</h2>
+
+    {/* show any global flags */}
+    {flags.length > 0 && (
+      <div className="flags-panel">
+        <h3>Accessibility Flags</h3>
+        <ul className="flags-list">
+          {flags.map(flag => <li key={flag}>⚠️ {flag}</li>)}
+        </ul>
+      </div>
+    )}
+
+    {/* per‑category summaries + tips */}
+    {summaryData.map(item => (
+      <article key={item.category} className="summary-article">
+        <h3>{item.category} (Quadrant {item.quadrant})</h3>
+        <p>{item.text}</p>
+
+        {item.tips.length > 0 && (
+          <ul className="response-tips">
+            {item.tips.map((tip, idx) => (
+              <li key={idx}>{tip}</li>
+            ))}
+          </ul>
+        )}
+      </article>
+    ))}
+  </section>
+)}
+
+
+          {view === 'settings' && <Settings />}
         </main>
       </div>
     </div>

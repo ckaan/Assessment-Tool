@@ -10,12 +10,12 @@
 
 body,
 html,
-#root {
-  margin: 0;
-  padding: 0;
-  height: 100%;
-  font-family: Arial, sans-serif;
-  color: var(--bg-dark);
+:root {
+  --sidebar-width: 16rem;           /* use rem units */
+  --primary-color: #0056b3;         /* darker blue for 4.5:1 contrast */
+  --accent-color: #3366cc;          /* color‑blind safe accent */
+  --bg-light: #ffffff;
+  --bg-dark:  #111111;
 }
 
 .dashboard-layout {
@@ -51,6 +51,11 @@ html,
   background: var(--bg-light);
   cursor: pointer;
   transition: background 0.2s, color 0.2s;
+}
+
+.nav-buttons button:focus {
+  outline: 3px solid #ffbf47;       /* visible focus ring */
+  outline-offset: 2px;
 }
 
 .nav-buttons button:hover,
@@ -143,19 +148,13 @@ html,
 
 [data-tooltip]:hover::after {
   content: attr(data-tooltip);
-  position: absolute;
-  bottom: 120%;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--bg-dark);
-  color: #fff;
-  padding: 0.3rem 0.6rem;
-  border-radius: 4px;
+  background: #111;                 /* dark bg */
+  color: #fff;                      /* white text */
   font-size: 0.9rem;
-  white-space: nowrap;
+  padding: 0.4rem 0.6rem;
 }
 
-
+/* Home Page*/
 .home-view,
 .settings-view {
   padding: 1.5rem;
@@ -185,4 +184,106 @@ html,
 .settings-menu a:hover {
   text-decoration: underline;
 }
+
+
+.home-view {
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.home-header {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.home-header h2 {
+  font-size: 1.75rem;
+  margin: 0;
+  color: #333;
+}
+
+.submission-count {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #555;
+}
+
+.submission-count span {
+  font-size: 1.5rem;
+  color: #007acc;
+  margin-right: 0.25rem;
+}
+
+.recent-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.recent-item {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  transition: background 0.2s;
+}
+
+.recent-item:hover {
+  background: #f0f8ff;
+}
+
+.recent-item-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.timestamp {
+  font-size: 0.875rem;
+  color: #777;
+}
+
+.name {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #222;
+}
+
+
+
+/* Settings page */
+.settings-view {
+  padding: 1.5rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+.settings-view table {
+  width: 100%;
+  border: 1px solid #ddd;
+}
+.settings-view th, .settings-view td {
+  padding: 0.5rem;
+}
+
+
+
+
+.response-tips {
+  margin-top: 0.5rem;
+  padding-left: 1.5rem;
+}
+.response-tips li {
+  margin-bottom: 0.25rem;
+  color: #555;
+  font-style: italic;
+}
+
+
+
+
 

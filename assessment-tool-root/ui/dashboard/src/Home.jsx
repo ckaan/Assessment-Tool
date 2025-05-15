@@ -1,36 +1,60 @@
 // ui/dashboard/src/Home.jsx
-import React, { useEffect, useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import './App.css';
 
-export default function Home() {
+export default function Home({ onSelect }) {
   const [takers, setTakers] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
 
   useEffect(() => {
-    fetch('/api/takers/?ordering=-submitted_at')
-      .then(res => res.json())
+    fetch('/api/takers/')               // DRF router endpoint
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
       .then(data => {
         setTakers(data);
+        setLoading(false);
+      })
+      .catch(err => {
+        console.error(err);
+        setError(err.message);
         setLoading(false);
       });
   }, []);
 
-  if (loading) return <p>Loading…</p>;
+  if (loading) return <p>Loading submissions…</p>;
+  if (error)   return <p className="home-error">Error: {error}</p>;
 
   return (
-    <div className="home-view">
-      <h2>Welcome back!</h2>
-      <p>
-        You have <strong>{takers.length} new assessment{subscribers.length !== 1 && 's'}</strong> submitted.
-      </p>
-      <h3>Recent submissions</h3>
+    <section className="home-view">
+      <div className="home-header">
+        <h2>Welcome to CanAssist Dashboard</h2>
+        <p className="submission-count">
+          <span>{takers.length}</span> new assessment
+          {takers.length !== 1 && 's'} submitted
+        </p>
+      </div>
+
       <ul className="recent-list">
         {takers.map(t => (
-          <li key={t.id}>
-            {new Date(t.submitted_at).toLocaleString()} – {t.name}
+          <li
+            key={t.id}
+            className="recent-item"
+            onClick={() => onSelect(t.id)}
+          >
+            <div className="recent-item-text">
+              <span className="timestamp">
+                {new Date(t.submitted_at).toLocaleString()}
+              </span>
+              <span className="name">— {t.name}</span>
+            </div>
           </li>
         ))}
       </ul>
-    </div>
+    </section>
   );
 }
+
 

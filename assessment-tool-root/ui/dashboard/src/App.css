@@ -286,4 +286,47 @@ html,
 
 
 
+.zoom-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.zoom-controls {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: flex;
+  gap: 0.25rem;
+  z-index: 10;
+}
+
+.zoom-controls button {
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  width: 2rem;
+  height: 2rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.zoom-controls button:hover {
+  opacity: 1;
+}
+
+
+/* ui/dashboard/src/AccessibleChart.css */
+.visually-hidden {
+  position: absolute !important;
+  height: 1px; 
+  width: 1px; 
+  overflow: hidden;
+  clip: rect(1px,1px,1px,1px);
+  white-space: nowrap; /* added line */
+}
+
 

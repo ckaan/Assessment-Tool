@@ -1,0 +1,66 @@
+version: "3.8"
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    env_file: ./.env
+    ports:
+      - "8000:8000"
+    networks:
+      default:
+        aliases:
+          - backend
+    volumes:
+      - ./backend/db.sqlite3:/app/db.sqlite3
+    # run migrations then serve
+    command: >
+      sh -c "
+        python manage.py migrate --noinput &&
+        python manage.py runserver 0.0.0.0:8000
+      "
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/')"]
+      interval: 5s
+      timeout: 2s
+      retries: 5
+
+
+
+  frontend:
+    build:
+      context: ./ui/dashboard
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    networks:
+      - default
+
+  n8n:
+    image: n8nio/n8n:latest
+    restart: always
+    ports:
+      - "5678:5678"
+    depends_on:
+      backend:
+        condition: service_healthy
+    environment:
+      - N8N_BASIC_AUTH_ACTIVE=true
+      - N8N_BASIC_AUTH_USER=${N8N_USER}
+      - N8N_BASIC_AUTH_PASSWORD=${N8N_PASSWORD}
+      - N8N_HOST=0.0.0.0
+      - N8N_PORT=5678
+      - WEBHOOK_URL=http://localhost:5678/
+      - N8N_EDITOR_BASE_URL=http://localhost:5678
+    networks:
+      - default
+    volumes:
+      - n8n_data:/home/node/.n8n
+      
+volumes:
+  n8n_data:
+  db_data:
+
+networks:
+  default:
+    driver: bridge

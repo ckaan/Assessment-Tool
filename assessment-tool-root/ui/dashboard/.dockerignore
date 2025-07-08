@@ -1,0 +1,11 @@
+# Node modules + build output
+node_modules
+build
+
+# Lockfiles (optional, if using one)
+yarn.lock
+package-lock.json
+
+# Dev artifacts
+.DS_Store
+.env

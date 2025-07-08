@@ -62,3 +62,21 @@ def calculate_quadrant_coordinates(responses):
 
     return result
 
+def quadrant_from_coords(x: float, y: float) -> int:
+    """
+    Quadrant numbering:
+      Q2 | Q1
+      ----+----
+      Q3 | Q4
+
+    But if you’re using the textbook 1=top-right, 2=top-left, 3=bottom-left, 4=bottom-right,
+    adjust this logic accordingly.
+    """
+    if x >= 0 and y >= 0:
+        return 1
+    if x <  0 and y >= 0:
+        return 2
+    if x <  0 and y <  0:
+        return 3
+    return 4
+

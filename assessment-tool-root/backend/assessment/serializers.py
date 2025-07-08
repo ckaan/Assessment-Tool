@@ -1,24 +1,32 @@
+# serializers.py
+
 from rest_framework import serializers
 from .models import AssessmentTaker, AssessmentResponse
 
 class AssessmentResponseSerializer(serializers.ModelSerializer):
     class Meta:
         model = AssessmentResponse
-        exclude = ['taker']  # ✅ Don't require taker in nested input
+        # only these two fields → drop the auto-generated `id` and `taker`
+        fields = ['question_id', 'response_value']
+
 
 class AssessmentTakerSerializer(serializers.ModelSerializer):
     responses = AssessmentResponseSerializer(many=True, read_only=True)
 
     class Meta:
-        model = AssessmentTaker
-        fields = ['id', 'name', 'email', 'submitted_at', 'responses'] 
+        model  = AssessmentTaker
+        fields = ['id', 'name', 'email', 'submitted_at', 'responses']
+
 
 class FullAssessmentSerializer(serializers.ModelSerializer):
+    # use our trimmed-down nested serializer
+    id = serializers.IntegerField(read_only=True)   
     responses = AssessmentResponseSerializer(many=True)
 
     class Meta:
-        model = AssessmentTaker
-        fields = ['name', 'email', 'responses']
+        model  = AssessmentTaker
+        # include `id` here so the created taker’s PK is returned
+        fields = ['id', 'name', 'email', 'responses']
 
     def validate_responses(self, value):
         if len(value) != 28:
@@ -34,4 +42,3 @@ class FullAssessmentSerializer(serializers.ModelSerializer):
         for response in responses_data:
             AssessmentResponse.objects.create(taker=taker, **response)
         return taker
-

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+.env
+.venv/
+backend/.venv/
+*.egg-info/
+
+# Django static/media
+staticfiles/
+media/
+
+# Node / React
+node_modules/
+ui/dashboard/node_modules/
+build/
+dist/
+.env.local
+.env.production
+.env.development
+
+# Mac and system files
+.DS_Store
+Thumbs.db

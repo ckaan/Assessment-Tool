@@ -1,0 +1,21 @@
+<!-- templates/admin/assessment/choose.html -->
+{% extends "admin/base_site.html" %}
+{% load static %}
+
+{% block extrahead %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'admin/assessment/dashboard.css' %}">
+{% endblock %}
+
+{% block content %}
+  <h1>{{ title }}</h1>
+  <div class="chart-grid">
+    {% for taker in takers %}
+      <div class="chart-card">
+        <a href="{% url 'admin:assessment_dashboard' taker_id=taker.id which='quadrant' %}">
+          {{ taker.name }} &ndash; {{ taker.submitted_at }}
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+{% endblock %}

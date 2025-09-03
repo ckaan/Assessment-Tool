@@ -1,0 +1,36 @@
+<!-- templates/admin/assessment/quadrant_overview.html -->
+{% extends "admin/base_site.html" %}
+{% load static %}
+
+{% block extrahead %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'admin/assessment/dashboard.css' %}">
+{% endblock %}
+
+{% block content %}
+  {% include "admin/assessment/_nav.html" %}
+  <h1>{{ title }}</h1>
+  <div class="chart-card">
+    <canvas id="overviewChart"></canvas>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    // White background plugin
+    Chart.register({
+      id: 'whiteBg',
+      beforeDraw: chart => { const ctx=chart.ctx; ctx.save(); ctx.globalCompositeOperation='destination-over'; ctx.fillStyle='white'; ctx.fillRect(0,0,chart.width,chart.height); ctx.restore(); }
+    });
+    const coords = {{ coords|safe }};
+    const order = [
+      'Community and Support Networks',
+      'Social and Cultural Learning',
+      'Learning Preferences',
+      'Motivation and Problem-Solving'
+    ];
+    const path = order.map(c=>({ x:coords[c].x,y:coords[c].y })).concat([ { x:coords[order[0]].x,y:coords[order[0]].y } ]);
+    new Chart(document.getElementById('overviewChart'), {
+      type:'scatter', data:{ datasets:[{ label:'Quadrant Path', data:path, showLine:true, fill:false, tension:0.2, pointBackgroundColor:'blue' },{ data:[{x:1,y:3},{x:5,y:3}], showLine:true, borderColor:'black', pointRadius:0 },{ data:[{x:3,y:1},{x:3,y:5}], showLine:true, borderColor:'black', pointRadius:0 }] },
+      options:{ scales:{ x:{min:1,max:5,title:{display:true,text:'Social ↔ Learning'}}, y:{min:1,max:5,title:{display:true,text:'Community ↔ Motivation'}} } }
+    });
+  </script>
+{% endblock %}

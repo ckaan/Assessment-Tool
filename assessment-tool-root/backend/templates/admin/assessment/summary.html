@@ -1,0 +1,46 @@
+{# templates/admin/assessment/summary.html #}
+{% extends "admin/base_site.html" %}
+{% load static %}
+
+{% block extrastyle %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'admin/assessment/dashboard.css' %}">
+  <style>
+    .summary-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:1rem; }
+    .category-card { background:#fff; border:1px solid #ddd; border-radius:12px; box-shadow:0 2px 6px rgba(0,0,0,.08); padding:1rem; }
+    .category-card h2 { margin:0 0 .25rem; color:#0052cc; }
+    .meta { margin:.25rem 0 .75rem; color:#222; font-size:.95rem; }
+    .level-badge { display:inline-block; font-size:.8rem; padding:.2rem .6rem; border-radius:999px; background:#eef2ff; color:#1d3fbf; margin-left:.25rem; }
+    .category-card ul { margin:.5rem 0 0; padding-left:1.1rem; color:#222; }
+  </style>
+{% endblock %}
+
+{% block content %}
+  {% include "admin/assessment/_nav.html" %}
+  <h1>{{ title }}</h1>
+
+  <div class="summary-grid">
+    {% for cat in categories %}
+      <div class="category-card">
+        <h2>{{ cat.name }}</h2>
+        <div class="meta">
+          <div><strong>Average:</strong> {{ cat.average|floatformat:2 }}</div>
+          <div><strong>Level:</strong> <span class="level-badge">{{ cat.level }}</span></div>
+        </div>
+
+        <div>
+          <strong>Recommendations:</strong>
+          {% if cat.recs %}
+            <ul>
+              {% for rec in cat.recs %}
+                <li>{{ rec }}</li>
+              {% endfor %}
+            </ul>
+          {% else %}
+            <div class="meta">No recommendations for this level.</div>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+{% endblock %}

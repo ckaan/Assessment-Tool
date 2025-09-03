@@ -1,0 +1,17 @@
+{# backend/templates/admin/assessment/settings.html #}
+{% extends "admin/base_site.html" %}
+{% load static %}
+
+{% block extrahead %}
+  {{ block.super }}
+  <link
+    rel="stylesheet"
+    href="{% static 'admin/assessment/dashboard.css' %}"
+  >
+{% endblock %}
+
+{% block content %}
+  {% include "admin/assessment/_nav.html" %}
+  <h1>{{ title }}</h1>
+  <p>Here you can configure assessment-dashboard settings.</p>
+{% endblock %}

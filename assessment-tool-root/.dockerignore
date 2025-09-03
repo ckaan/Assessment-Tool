@@ -1,0 +1,12 @@
+# ignore your Python venv inside backend
+backend/.venv
+backend/venv
+
+# (optionally) ignore React deps and build caches
+ui/dashboard/node_modules
+ui/dashboard/build
+
+# ignore editor, OS, and Pycache cruft
+*.pyc
+__pycache__/
+.DS_Store

@@ -1,0 +1,33 @@
+{# templates/admin/assessment/_nav.html #}
+<nav class="model-nav">
+  {# “Choose” is a global page, no taker_id #}
+  <a
+    href="{% url 'admin:assessment_choose' %}"
+    class="{% if current_view == 'choose' %}selected{% endif %}"
+  >Choose</a>
+
+  <a
+    href="{% url 'admin:assessment_dashboard' taker_id=taker_id which='quadrant' %}"
+    class="{% if current_view == 'quadrant' %}selected{% endif %}"
+  >Quadrant</a>
+
+  <a
+    href="{% url 'admin:assessment_dashboard' taker_id=taker_id which='slp' %}"
+    class="{% if current_view == 'slp' %}selected{% endif %}"
+  >Social vs Learning</a>
+
+  <a
+    href="{% url 'admin:assessment_dashboard' taker_id=taker_id which='cm' %}"
+    class="{% if current_view == 'cm' %}selected{% endif %}"
+  >Community vs Motivation</a>
+
+  <a
+    href="{% url 'admin:assessment_dashboard' taker_id=taker_id which='summary' %}"
+    class="{% if current_view == 'summary' %}selected{% endif %}"
+  >Summary</a>
+
+  <a
+    href="{% url 'admin:assessment_dashboard' taker_id=taker_id which='settings' %}"
+    class="{% if current_view == 'settings' %}selected{% endif %}"
+  >Settings</a>
+</nav>

@@ -1,40 +1,38 @@
 version: "3.8"
+
 services:
   backend:
     build:
-      context: ./backend
-      dockerfile: Dockerfile
-    env_file: ./.env
+      context: .                       # repo root—so it sees both backend/ and ui/dashboard/build
+      dockerfile: backend/Dockerfile  # your Django Dockerfile
+    env_file: .env
     ports:
       - "8000:8000"
-    networks:
-      default:
-        aliases:
-          - backend
     volumes:
       - ./backend/db.sqlite3:/app/db.sqlite3
-    # run migrations then serve
+      - ./ui/dashboard/build:/app/ui/dashboard/build:ro
     command: >
       sh -c "
         python manage.py migrate --noinput &&
+        python manage.py collectstatic --noinput &&
         python manage.py runserver 0.0.0.0:8000
       "
     healthcheck:
-      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/')"]
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/"]
       interval: 5s
       timeout: 2s
       retries: 5
 
-
-
   frontend:
     build:
-      context: ./ui/dashboard
-      dockerfile: Dockerfile
+      context: ui/dashboard           # your React app folder
+      dockerfile: Dockerfile          # the Dockerfile living inside ui/dashboard
+      args:
+        REACT_APP_API_BASE: "http://backend:8000"
     ports:
-      - "3000:80"
-    networks:
-      - default
+      - "3001:80"
+    depends_on:
+      - backend
 
   n8n:
     image: n8nio/n8n:latest
@@ -52,15 +50,8 @@ services:
       - N8N_PORT=5678
       - WEBHOOK_URL=http://localhost:5678/
       - N8N_EDITOR_BASE_URL=http://localhost:5678
-    networks:
-      - default
     volumes:
       - n8n_data:/home/node/.n8n
-      
+
 volumes:
   n8n_data:
-  db_data:
-
-networks:
-  default:
-    driver: bridge

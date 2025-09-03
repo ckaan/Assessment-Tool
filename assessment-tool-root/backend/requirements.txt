@@ -7,3 +7,5 @@ django-extensions
 pydantic
 gunicorn 
 requests
+matplotlib>=3.10.3
+whitenoise>=6.4.0

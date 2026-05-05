@@ -5,24 +5,16 @@
 FROM node:18-alpine AS builder
 WORKDIR /app
 
-# copy lockfiles & manifest
-COPY package.json package-lock.json* yarn.lock* ./
+# copy package files
+COPY package.json package-lock.json* ./
 
-# ensure TS is present (CRA needs it)
-RUN npm install typescript --legacy-peer-deps --no-audit
+# install dependencies with compatible versions
+RUN npm install --legacy-peer-deps --no-audit \
+    ajv@^8.0.0 \
+    ajv-keywords@^5.0.0 \
+    schema-utils@^4.0.0
 
-# pin / patch schema-utils deps if needed
-RUN npm install --legacy-peer-deps --no-audit ajv@^6.12.6 ajv-keywords@^3.5.2
-
-# improve network resilience
-RUN npm config set fetch-retries 5 \
- && npm config set fetch-retry-factor 2 \
- && npm config set fetch-retry-mintimeout 20000 \
- && npm config set fetch-retry-maxtimeout 120000
-
-
-
-# install everything
+# install the rest of dependencies
 RUN npm install --legacy-peer-deps --no-audit
 
 ARG REACT_APP_API_BASE
@@ -30,6 +22,12 @@ ENV REACT_APP_API_BASE=$REACT_APP_API_BASE
 
 # copy in your React source & build it
 COPY . .
+
+# DEBUG: verify the files exist in the image
+RUN echo "=== ls src ===" && ls -la src || true \
+ && echo "=== find Sidebar ===" && find /app -maxdepth 4 -type f -iname 'Sidebar*' -print || true \
+ && echo "=== find DashboardRouter ===" && find /app -maxdepth 4 -type f -iname 'DashboardRouter*' -print || true
+
 RUN npm run build
 
 ########################################
@@ -37,11 +35,8 @@ RUN npm run build
 ########################################
 FROM nginx:alpine
 
-# drop default vhost
 RUN rm /etc/nginx/conf.d/default.conf
-COPY nginx.conf /etc/nginx/conf.d/default.conf
-
-# copy the compiled React into nginx’s html root
+COPY nginx.conf /etc/nginx/nginx.conf
 COPY --from=builder /app/build /usr/share/nginx/html
 
 EXPOSE 80

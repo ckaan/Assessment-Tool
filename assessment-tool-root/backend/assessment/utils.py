@@ -1,38 +1,77 @@
+# Name: Caner Kaan Balseven
+# Date: 2025-09-25
+# File Location: backend/assessment/utils.py
+#
+# Responsibilities:
+# - Compute per-category averages from 28 Likert responses.
+# - Compute (x, y) quadrant coordinates per category from static axis maps.
+# - Infer quadrant number from (x, y) relative to a midpoint.
+# - Rank categories by statistical “distance” (and z-score) and attach
+#   recommendation text pulled from RECOMMENDATIONS.
+#
+# Notes:
+# - All functions are pure w.r.t. the provided queryset/iterables (no DB writes).
+# - The RECOMMENDATIONS constant is kept inline to match your snippet; you can
+#   move it to services/recommendations.py if you prefer (update import paths).
+# - Expected response_value scale: integers in [1..5].
+
 import io
 import math
 import statistics
 from typing import Dict, Optional, Any, List
 
-from .models import AssessmentResponse
-from .recommendations import RECOMMENDATIONS
-from .validators import ResponsesPayload
+# These imports reflect your snippet’s relative layout. Adjust if moved.
+from .models import AssessmentResponse  # noqa: F401 (import hints usage)
+from .recommendations import RECOMMENDATIONS as EXTERNAL_RECS  # optional external
+from .validators import ResponsesPayload  # noqa: F401 (type-level reference only)
 
 
 def calculate_category_averages(responses_qs) -> Dict[str, Optional[float]]:
     """
     Compute the simple average response_value for each static category range.
     Returns { category_name: average or None }.
+
+    Args:
+        responses_qs: Iterable of model-like objects with .question_id ('Q1'..'Q28')
+                      and .response_value (int in 1..5).
+
+    Behavior:
+        - Builds a {question_number -> response_value} map.
+        - For each category’s fixed question numbers, averages available values.
+        - If a category is missing answers, returns None for that category.
+
+    Time:
+        - O(N) to build map + small constant per category (28 total items).
     """
-    # Define static question‐to‐category mapping
+    # Define static question-to-category mapping (1-indexed question numbers).
     groups = {
-        "Community and Support Networks": list(range(1, 8)),
-        "Social and Cultural Learning":    list(range(8, 15)),
-        "Learning Preferences":            list(range(15, 22)),
-        "Motivation and Problem-Solving":  list(range(22, 29)),
+        "Community and Support Networks": list(range(1, 8)),   # Q1..Q7
+        "Social and Cultural Learning":    list(range(8, 15)),  # Q8..Q14
+        "Learning Preferences":            list(range(15, 22)), # Q15..Q21
+        "Motivation and Problem-Solving":  list(range(22, 29)), # Q22..Q28
     }
 
     # Build question_num -> response_value map
     resp_map: Dict[int, int] = {}
+
+    # LOOP: iterate all responses to parse "Q<num>" and store numeric key -> value.
+    # - We strip the leading 'Q' and convert to int.
+    # - Any parsing issues are ignored (continue), to be robust to bad rows.
     for r in responses_qs:
         try:
-            num = int(r.question_id.lstrip('Q'))
+            num = int(r.question_id.lstrip('Q'))  # e.g., "Q12" -> 12
             resp_map[num] = r.response_value
         except Exception:
+            # IF parsing fails, skip this record (defensive programming).
             continue
 
     results: Dict[str, Optional[float]] = {}
+
+    # LOOP: for each category, collect available values and average them.
     for cat, nums in groups.items():
+        # Comprehension filters out missing question numbers.
         vals = [resp_map[n] for n in nums if n in resp_map]
+        # IF no values exist for this category, record None; ELSE record rounded mean.
         results[cat] = round(sum(vals) / len(vals), 2) if vals else None
 
     return results
@@ -42,28 +81,39 @@ def calculate_quadrant_coordinates(responses_qs) -> Dict[str, Dict[str, Optional
     """
     For each static category, compute X and Y by averaging its mapped question responses.
     Returns { category_name: {'x': avg_x, 'y': avg_y} }.
+
+    Notes:
+        - Each category has two axes (x, y), each mapping to a subset of questions.
+        - Missing answers yield None for that axis.
     """
-    # Static axis mapping
+    # Static axis mapping (1-indexed question numbers).
     axes = {
-        "Community and Support Networks": {"x": [2,4,7],   "y": [1,3,5,6]},
-        "Social and Cultural Learning":    {"x": [8,10,11], "y": [9,12,13,14]},
-        "Learning Preferences":            {"x": [15,17,18],"y": [16,19,20,21]},
-        "Motivation and Problem-Solving":  {"x": [22,24,25],"y": [23,26,27,28]},
+        "Community and Support Networks": {"x": [2, 4, 7],    "y": [1, 3, 5, 6]},
+        "Social and Cultural Learning":   {"x": [8, 10, 11],  "y": [9, 12, 13, 14]},
+        "Learning Preferences":           {"x": [15, 17, 18], "y": [16, 19, 20, 21]},
+        "Motivation and Problem-Solving": {"x": [22, 24, 25], "y": [23, 26, 27, 28]},
     }
 
     # Build question_num -> response_value map
     resp_map: Dict[int, int] = {}
+
+    # LOOP: same parsing pattern as above, tolerant to bad rows.
     for r in responses_qs:
         try:
             num = int(r.question_id.lstrip('Q'))
             resp_map[num] = r.response_value
         except Exception:
+            # IF parsing fails, skip this record.
             continue
 
     coords: Dict[str, Dict[str, Optional[float]]] = {}
+
+    # LOOP: for each category, compute average for x-questions and y-questions.
     for cat, ax in axes.items():
         x_vals = [resp_map[n] for n in ax['x'] if n in resp_map]
         y_vals = [resp_map[n] for n in ax['y'] if n in resp_map]
+
+        # IF no values for an axis, set that axis to None; ELSE rounded mean.
         coords[cat] = {
             'x': round(sum(x_vals) / len(x_vals), 2) if x_vals else None,
             'y': round(sum(y_vals) / len(y_vals), 2) if y_vals else None,
@@ -71,21 +121,30 @@ def calculate_quadrant_coordinates(responses_qs) -> Dict[str, Dict[str, Optional
     return coords
 
 
-def quadrant_from_coords(x: float, y: float, midpoint: float = 3.0) -> int:
+def quadrant_from_coords(x: Optional[float], y: Optional[float], midpoint: float = 3.0) -> int:
     """
     Determine quadrant number given (x,y) and center midpoint.
-    Q2 | Q1
-    ----+----
-    Q3 | Q4
+
+        Q2 | Q1
+        ---+---
+        Q3 | Q4
+
+    Returns:
+        0 if either coordinate is None; else 1..4 per the diagram above.
     """
+    # IF missing coordinate(s), no quadrant can be determined.
     if x is None or y is None:
         return 0
+    # IF x >= mid AND y >= mid, it's the top-right quadrant (Q1).
     if x >= midpoint and y >= midpoint:
         return 1
-    if x <  midpoint and y >= midpoint:
+    # IF x < mid AND y >= mid, it's the top-left quadrant (Q2).
+    if x < midpoint and y >= midpoint:
         return 2
-    if x <  midpoint and y <  midpoint:
+    # IF x < mid AND y < mid, it's bottom-left (Q3).
+    if x < midpoint and y < midpoint:
         return 3
+    # ELSE (x >= mid AND y < mid), bottom-right (Q4).
     return 4
 
 
@@ -94,48 +153,68 @@ def pick_statistical_recommendations(
     midpoint: float = 3.0
 ) -> List[Dict[str, Any]]:
     """
-    From computed coordinates, pick top‐impact categories via distance and z‐score,
-    then return for each: category, distance, z_score, recommendation text, highlight flag.
+    From computed coordinates, pick top-impact categories via distance and z-score,
+    then return, for each category:
+      - category
+      - distance (Euclidean distance from center)
+      - z_score (normalized distance within the set)
+      - recommendation (first text match for its quadrant)
+      - highlight (bool → True when z > 1)
+
+    Sorting:
+      - Descending by distance, so “furthest from center” appears first.
     """
-    # Compute distances from center
+    # Compute distances from center for categories with both x and y present.
     dist_map: Dict[str, float] = {}
+
+    # LOOP: visit each category → compute hypot(x-mid, y-mid) if both axes exist.
     for cat, c in coords.items():
         x, y = c.get('x'), c.get('y')
+        # IF both x and y not None, compute distance; ELSE skip.
         if x is not None and y is not None:
-            dist_map[cat] = math.hypot(x-midpoint, y-midpoint)
+            dist_map[cat] = math.hypot(x - midpoint, y - midpoint)
 
+    # IF no valid distances (e.g., all missing), return empty list.
     if not dist_map:
         return []
 
-    # Statistical moments
+    # Statistical moments for z-score.
     vals = list(dist_map.values())
     mean = statistics.mean(vals)
-    std  = statistics.pstdev(vals) if len(vals)>1 else 0
+    std = statistics.pstdev(vals) if len(vals) > 1 else 0  # pstdev for population
 
     summary: List[Dict[str, Any]] = []
+
+    # LOOP: assemble per-category summary rows.
     for cat, dist in dist_map.items():
-        z = (dist - mean) / std if std>0 else 0
-        # Best quadrant rec text
+        # IF std==0 (all equal distances), define z=0 to avoid division by zero.
+        z = (dist - mean) / std if std > 0 else 0
+
+        # Determine quadrant (uses the IF/ELIF ladder inside quadrant_from_coords).
         quad = quadrant_from_coords(coords[cat]['x'], coords[cat]['y'], midpoint)
-        recs = RECOMMENDATIONS.get(cat, {}).get(quad, [])
-        text = recs[0] if recs else ''
+
+        # Pull recommendation text from either external map (preferred) or local fallback.
+        recs_map = EXTERNAL_RECS if EXTERNAL_RECS else RECOMMENDATIONS
+        recs = recs_map.get(cat, {}).get(quad, [])
+        text = recs[0] if recs else ""
+
         summary.append({
-            'category':     cat,
-            'distance':     round(dist, 2),
-            'z_score':      round(z, 2),
+            'category':       cat,
+            'distance':       round(dist, 2),
+            'z_score':        round(z, 2),
             'recommendation': text,
-            'highlight':    z > 1,
+            # IF z-score is > 1 std above mean distance, mark as highlight.
+            'highlight':      z > 1,
         })
 
-    # Sort descending by distance
+    # Sort descending by distance so highest-impact categories appear first.
     summary.sort(key=lambda d: d['distance'], reverse=True)
     return summary
 
 
-
-
-# ───────────── Recommendations Mapping ─────────────
-# (You can also move this into recommendations.py if preferred)
+# ───────────── Recommendations Mapping (fallback) ─────────────
+# Kept here to mirror your snippet. If you use services/recommendations.py,
+# this will be ignored because EXTERNAL_RECS will be truthy.
 
 RECOMMENDATIONS = {
     "Community and Support Networks": {

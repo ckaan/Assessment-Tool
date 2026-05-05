@@ -1,20 +1,17 @@
-version: "3.8"
-
+# docker-compose.yml
 services:
   backend:
     build:
-      context: .                       # repo root—so it sees both backend/ and ui/dashboard/build
-      dockerfile: backend/Dockerfile  # your Django Dockerfile
+      context: .
+      dockerfile: backend/Dockerfile
     env_file: .env
     ports:
       - "8000:8000"
     volumes:
       - ./backend/db.sqlite3:/app/db.sqlite3
-      - ./ui/dashboard/build:/app/ui/dashboard/build:ro
     command: >
       sh -c "
         python manage.py migrate --noinput &&
-        python manage.py collectstatic --noinput &&
         python manage.py runserver 0.0.0.0:8000
       "
     healthcheck:
@@ -25,20 +22,56 @@ services:
 
   frontend:
     build:
-      context: ui/dashboard           # your React app folder
-      dockerfile: Dockerfile          # the Dockerfile living inside ui/dashboard
+      context: ui/dashboard
+      dockerfile: Dockerfile
       args:
         REACT_APP_API_BASE: "http://backend:8000"
     ports:
-      - "3001:80"
+      - "3000:80"
     depends_on:
-      - backend
+      backend:
+        condition: service_healthy
+    environment:
+      - REACT_APP_API_BASE=http://backend:8000
+
+  mongo:
+    image: mongo:7
+    restart: always
+    ports:
+      - "27017:27017"
+    command: ["--bind_ip_all"]                 # ← important
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}  # admin
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD}  # example
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.runCommand({ ping: 1 })", "-u", "${MONGO_INITDB_ROOT_USERNAME}", "-p", "${MONGO_INITDB_ROOT_PASSWORD}", "--authenticationDatabase", "admin"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+
+  mongo_express:
+    image: mongo-express:1
+    restart: always
+    ports:
+      - "8081:8081"
+    depends_on:
+      mongo:
+        condition: service_healthy
+    environment:
+      # Use ONE of the two blocks below. This URL form is the most robust:
+      ME_CONFIG_MONGODB_URL: "mongodb://${MONGO_INITDB_ROOT_USERNAME}:${MONGO_INITDB_ROOT_PASSWORD}@mongo:27017/?authSource=admin"
+      ME_CONFIG_BASICAUTH: "true"
+      ME_CONFIG_BASICAUTH_USERNAME: ${ME_CONFIG_BASICAUTH_USERNAME}
+      ME_CONFIG_BASICAUTH_PASSWORD: ${ME_CONFIG_BASICAUTH_PASSWORD}
 
   n8n:
     image: n8nio/n8n:latest
     restart: always
     ports:
-      - "5678:5678"
+      - "5679:5678"
     depends_on:
       backend:
         condition: service_healthy
@@ -48,10 +81,13 @@ services:
       - N8N_BASIC_AUTH_PASSWORD=${N8N_PASSWORD}
       - N8N_HOST=0.0.0.0
       - N8N_PORT=5678
-      - WEBHOOK_URL=http://localhost:5678/
-      - N8N_EDITOR_BASE_URL=http://localhost:5678
+      - WEBHOOK_URL=http://localhost:5679/
+      - N8N_EDITOR_BASE_URL=http://localhost:5679
     volumes:
       - n8n_data:/home/node/.n8n
 
 volumes:
+  mongo_data:
   n8n_data:
+
+  

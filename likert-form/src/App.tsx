@@ -378,7 +378,10 @@ export default function App(): JSX.Element {
     for (const key of Object.keys(qMeta)) init[key] = null;
     return init;
   });
+  const [name, setName] = useState<string>("");
+  const [email, setEmail] = useState<string>("");
   const [submitted, setSubmitted] = useState<boolean>(false);
+  const [submitting, setSubmitting] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
 
   const [currentInView, setCurrentInView] = useState<number>(1);
@@ -420,18 +423,58 @@ export default function App(): JSX.Element {
   const onSelect = (key: string, val: number) =>
     setAnswers((prev) => ({ ...prev, [key]: val }));
 
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (!name.trim()) {
+      setError("Please enter your name.");
+      return;
+    }
+    if (!emailPattern.test(email.trim())) {
+      setError("Please enter a valid email address.");
+      return;
+    }
     if (!allAnswered) {
       setError("Please answer all questions.");
       return;
     }
     setError(null);
-    setSubmitted(true);
+
+    // Backend expects exactly 28 responses shaped as {question_id: "Q1".."Q28", response_value: 1-5},
+    // ordered by question number (matches qMeta, built in section order: community, social, preferences, motivation).
+    const responses = Object.keys(qMeta)
+      .sort((a, b) => qMeta[a].number - qMeta[b].number)
+      .map((key) => ({
+        question_id: `Q${qMeta[key].number}`,
+        response_value: answers[key],
+      }));
+
     localStorage.setItem(
       "likert-uvic-a11y",
-      JSON.stringify({ answers, at: Date.now() })
+      JSON.stringify({ name, email, answers, at: Date.now() })
     );
+
+    setSubmitting(true);
+    try {
+      const res = await fetch(import.meta.env.VITE_N8N_WEBHOOK_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: name.trim(), email: email.trim(), responses }),
+      });
+      if (!res.ok) {
+        throw new Error(`Submission failed (status ${res.status}).`);
+      }
+      setSubmitted(true);
+    } catch (err) {
+      setError(
+        err instanceof Error
+          ? `${err.message} Please try again in a moment.`
+          : "Something went wrong submitting your responses. Please try again."
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   const tts = useTTS({ rate: 1.0, pitch: 1.0, volume: 1.0 });
@@ -492,12 +535,36 @@ export default function App(): JSX.Element {
         </div>
 
         <div className="sr-only" aria-live="assertive">
-          {error ? "Please answer all questions." : ""}
+          {error || ""}
         </div>
         <div className="sr-only" aria-live="polite">
-          {submitted ? "Thanks! Your responses were saved locally." : ""}
+          {submitted ? "Thanks! Your responses were submitted." : ""}
         </div>
 
+        {error && (
+          <div
+            role="alert"
+            className="rounded-xl mb-4 p-4 border bg-white text-[color:var(--textOnLight)]"
+            style={{ borderColor: "#dc2626" }}
+          >
+            {error}
+          </div>
+        )}
+
+        {submitted ? (
+          <div
+            className="rounded-2xl shadow-sm p-6 border bg-white text-[color:var(--textOnLight)]"
+            style={{ borderColor: "#ffffff22" }}
+          >
+            <h2 className="text-xl font-bold mb-2" style={{ color: "var(--blue)" }}>
+              Thanks, {name}!
+            </h2>
+            <p>
+              Your responses were submitted. Your results and recommendations will be emailed
+              to <strong>{email}</strong> shortly.
+            </p>
+          </div>
+        ) : (
         <div
           className="relative"
           style={{
@@ -516,6 +583,44 @@ export default function App(): JSX.Element {
             className="rounded-2xl shadow-sm p-6 space-y-8 border bg-white text-[color:var(--textOnLight)]"
             style={{ borderColor: "#ffffff22" }}
           >
+            <section aria-labelledby="contact-heading">
+              <h2 id="contact-heading" className="text-xl font-bold mb-4" style={{ color: "var(--blue)" }}>
+                Your Details
+              </h2>
+              <div className="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label htmlFor="taker-name" className="block text-sm font-medium mb-1" style={{ color: THEME.navy }}>
+                    Full name *
+                  </label>
+                  <input
+                    id="taker-name"
+                    type="text"
+                    value={name}
+                    onChange={(e) => setName(e.target.value)}
+                    required
+                    className="w-full rounded-lg border px-3 py-2 bg-white"
+                    style={{ borderColor: `${THEME.blue}33` }}
+                    autoComplete="name"
+                  />
+                </div>
+                <div>
+                  <label htmlFor="taker-email" className="block text-sm font-medium mb-1" style={{ color: THEME.navy }}>
+                    Email *
+                  </label>
+                  <input
+                    id="taker-email"
+                    type="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    required
+                    className="w-full rounded-lg border px-3 py-2 bg-white"
+                    style={{ borderColor: `${THEME.blue}33` }}
+                    autoComplete="email"
+                  />
+                </div>
+              </div>
+            </section>
+
             {SECTIONS.map((sec, sIdx) => (
               <section
                 key={sec.id}
@@ -558,14 +663,16 @@ export default function App(): JSX.Element {
             <div className="mt-4">
               <button
                 type="submit"
-                className="px-6 py-3 rounded-xl font-semibold shadow-md transition hover:opacity-95 active:opacity-90 focus:outline-none focus-visible:ring-4"
+                disabled={submitting}
+                className="px-6 py-3 rounded-xl font-semibold shadow-md transition hover:opacity-95 active:opacity-90 focus:outline-none focus-visible:ring-4 disabled:opacity-60 disabled:cursor-not-allowed"
                 style={{ backgroundColor: "var(--gold)", color: "#1a1a1a", boxShadow: "0 4px 14px rgba(0,0,0,.15)" }}
               >
-                Submit
+                {submitting ? "Submitting…" : "Submit"}
               </button>
             </div>
           </form>
         </div>
+        )}
 
         <div
           className="fixed bottom-4 right-4 z-50 bg-white/95 text-[color:var(--textOnLight)] border rounded-xl shadow-lg"

@@ -2,7 +2,7 @@
 
 **Recommendation Document · v1.1**
 
-> Prepared for **CanAssist**, University of Victoria — **Kaan Balseven**
+> Prepared for **CanAssist**, University of Victoria; **Kaan Balseven**
 > Issued 2025-03-20 · Revised 2025-03-24 · Status: Phase 1 complete
 
 ---
@@ -12,7 +12,7 @@
 | Version | Date | Author | Change |
 |---|---|---|---|
 | 1.0 | 2025-03-20 | Kaan | Initial drafting |
-| 1.1 | 2025-03-24 | Kaan | Recommendation report completed — Phase 1 |
+| 1.1 | 2025-03-24 | Kaan | Recommendation Report Completed - Phase 1 |
 
 ### Contents
 
@@ -45,9 +45,12 @@ This tool helps identify individuals' strengths and areas for growth by objectiv
 
 The product should meet the following objectives to effectively assess individuals :
 
-- **Evaluate Candidate Preparedness** — Develop a comprehensive assessment tool that evaluates candidates' cognitive, intrapersonal, and interpersonal competencies to ensure alignment with job requirements and organizational culture [1].
-- **Identify Development Needs of Candidate** — The tool also highlights areas for growth, supporting personalized training and development plans
-- **Legal and Data Protection Compliance** — Comply with British Columbia Laws, PIPA.
+- Evaluate Candidate Preparedness
+  - Develop a comprehensive assessment tool that evaluates candidates' cognitive, intrapersonal, and interpersonal competencies to ensure alignment with job requirements and organizational culture [1].
+- Identify Development Needs of Candidate
+  - The tool also highlights areas for growth, supporting personalized training and development plans
+- Legal and Data Protection Compliance
+  - Comply with British Columbia Laws, PIPA.
 
 Key features required to meet these objectives include:
 
@@ -63,50 +66,10 @@ To ensure candidates not only meet job-specific requirements but also align with
 
 Foundations Criterias: Self-Development, Critical Thinking, Equity & Inclusion, Leadership, Professionalism, Teamwork, Technology.
 
-<p align="center">
-<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="wr-fig-title wr-fig-desc" width="100%">
-  <title id="wr-fig-title">Conceptual model of Work Readiness</title>
-  <desc id="wr-fig-desc">A demand/supply equilibrium feeding a central Work Readiness node, fed by Educational Institutions, surrounded by regional, technological, social and economic factors.</desc>
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#8493ac"></path>
-    </marker>
-  </defs>
-  <rect width="720" height="360" fill="#ffffff"></rect>
-  <g font-family="monospace" font-size="12" fill="#8493ac">
-    <rect x="18" y="14" width="100" height="26" rx="13" fill="none" stroke="#b9c3d4"></rect>
-    <text x="68" y="31" text-anchor="middle">REGION</text>
-    <rect x="602" y="14" width="100" height="26" rx="13" fill="none" stroke="#b9c3d4"></rect>
-    <text x="652" y="31" text-anchor="middle">TECHNOLOGY</text>
-    <rect x="18" y="320" width="100" height="26" rx="13" fill="none" stroke="#b9c3d4"></rect>
-    <text x="68" y="337" text-anchor="middle">SOCIAL</text>
-    <rect x="602" y="320" width="110" height="26" rx="13" fill="none" stroke="#b9c3d4"></rect>
-    <text x="657" y="337" text-anchor="middle">ECONOMIC</text>
-  </g>
-  <rect x="30" y="120" width="190" height="96" rx="10" fill="#e7f0f9" stroke="#0b5fa5"></rect>
-  <text x="125" y="148" text-anchor="middle" font-weight="600" font-size="15" fill="#16233a">Demand</text>
-  <text x="125" y="166" text-anchor="middle" font-size="11" fill="#51617a">Functional approach</text>
-  <text x="125" y="188" text-anchor="middle" font-size="11" fill="#51617a">Employer needs &amp;</text>
-  <text x="125" y="202" text-anchor="middle" font-size="11" fill="#51617a">expectations</text>
-  <rect x="500" y="120" width="190" height="96" rx="10" fill="#f7ecd9" stroke="#b8791a"></rect>
-  <text x="595" y="148" text-anchor="middle" font-weight="600" font-size="15" fill="#16233a">Supply</text>
-  <text x="595" y="166" text-anchor="middle" font-size="11" fill="#51617a">Behavioural approach</text>
-  <text x="595" y="188" text-anchor="middle" font-size="11" fill="#51617a">Individual behaviour,</text>
-  <text x="595" y="202" text-anchor="middle" font-size="11" fill="#51617a">goals &amp; growth</text>
-  <circle cx="360" cy="168" r="66" fill="#ffffff" stroke="#06304f" stroke-width="2"></circle>
-  <text x="360" y="160" text-anchor="middle" font-weight="700" font-size="15" fill="#16233a">Work</text>
-  <text x="360" y="180" text-anchor="middle" font-weight="700" font-size="15" fill="#16233a">Readiness</text>
-  <text x="360" y="198" text-anchor="middle" font-family="monospace" font-size="9" letter-spacing="1" fill="#8493ac">EQUILIBRIUM</text>
-  <line x1="220" y1="168" x2="292" y2="168" stroke="#8493ac" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrow)"></line>
-  <line x1="500" y1="168" x2="428" y2="168" stroke="#8493ac" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrow)"></line>
-  <rect x="260" y="272" width="200" height="58" rx="9" fill="#ffffff" stroke="#b9c3d4"></rect>
-  <text x="360" y="296" text-anchor="middle" font-weight="600" font-size="13" fill="#16233a">Educational Institutions</text>
-  <text x="360" y="313" text-anchor="middle" font-size="10.5" fill="#51617a">Curriculum, training, skill development</text>
-  <line x1="330" y1="272" x2="150" y2="216" stroke="#8493ac" stroke-width="1.5" marker-end="url(#arrow)"></line>
-  <line x1="390" y1="272" x2="570" y2="216" stroke="#8493ac" stroke-width="1.5" marker-end="url(#arrow)"></line>
-</svg>
-<br><em>Figure 1 — Conceptual model of Work Readiness, illustrated from the source description (equilibrium of demand and supply, fed by educational institutions, situated within regional, technological, social and economic context). Recreated for this report; original figure by Kamini et al. (2024) was not available at time of publishing.</em>
-</p>
+<div align="center">
+  <img src="figures/foundationdiagram.png" alt="foundation-diagram">
+</div>
+<div align="center"></div>
 
 This diagram represents a conceptual model of Work Readiness (WR), which is in the study of Kamini and her teammates that is published in 2024, integrating multiple levels and theoretical approaches to describe how individuals become prepared for the workforce. The model is structured around an equilibrium/transformative approach, demand and supply approach. In addition, the model also affected by region, technology, social factors, economic factors, etc.
 
@@ -303,4 +266,4 @@ Responsive design principles will also be used to ensure that the interface is o
 
 ---
 
-*Job Readiness Assessment Tool — Recommendation Document · CanAssist · University of Victoria*
+*Job Readiness Assessment Tool; Recommendation Document · CanAssist · University of Victoria*

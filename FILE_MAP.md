@@ -6,10 +6,6 @@ What every source file in this repo does, and how the pieces connect. Three sub-
 - **`assessment-tool-root/ui/dashboard/`**: React (Create React App) dashboard for **organization staff** to browse submitted assessments and view quadrant/category charts.
 - **`likert-form/`**: Standalone Vite + React + TS app for **assessment takers**, the 28-question Likert form that posts to an n8n webhook, which relays it into the backend and triggers a results email.
 
-Two data paths exist side by side. Taker submissions flow `likert-form -> n8n -> backend /api/submit/ -> SQLite (+ Mongo mirror via a signal)`. Org staff read back through `ui/dashboard -> backend /api/... -> SQLite`; Mongo has its own separate read/sync endpoints under `/api/mongo/`, which the dashboard doesn't actually use.
-
-> A first pass at this map turned up several dead files and one misplaced management command. Those have since been fixed: `assessment/views.py` and `assessment/utils.py` were deleted (both were orphaned, unreferenced, and `utils.py` would raise `ImportError` if it were ever run); `assessment/mongo/sync_mongo.py` was moved to `assessment/management/commands/sync_mongo.py`, the location Django actually requires for `manage.py sync_mongo` to work; the unused duplicate `src/components/ErrorBoundary.jsx` was removed from the dashboard, along with eight other dead files with no live imports (`AccessibleChart.jsx`, `ZoomWrapper.jsx`, `logo.svg`, `QuadrantOverview.jsx`, `CategoryChart.jsx`, `GraphWithDescription.jsx`, `ImpactBadge.jsx`, `describe.js`). The table below reflects the current, cleaned-up state.
-
 ---
 
 ## `assessment-tool-root/backend/`: Django API
@@ -107,7 +103,7 @@ React 19 on CRA, proxies to the Django backend at `localhost:8000` in dev. Chart
 | `src/pages/QuadrantPage.jsx` | The main quadrant scatter chart (Chart.js), with crosshairs and an accessible read-aloud summary. |
 | `src/pages/CompareAxesPage.jsx` | A line chart comparing category pairs against a midpoint baseline, with a read-aloud summary. |
 | `src/pages/SummaryPage.jsx` | Per-category cards with score/impact badges and recommendation text. |
-| `src/pages/SettingsPage.jsx` | Staff tools: preview and delete old submissions (data retention), and trigger the n8n "send results email" webhook for a given taker. |
+| `src/pages/SettingsPage.jsx` | Non-Functional! -- Staff tools: preview and delete old submissions (data retention), and trigger the n8n "send results email" webhook for a given taker. |
 | `src/utils/constants.js` | `ORDER`, the canonical category display order used across pages, plus an unused `categoryRanges` export. |
 | `src/utils/impact.js` | `classifyImpact()` and `impactBadgeStyle()`, used live by `SummaryPage`. |
 | `src/utils/voiceAssistant.js` | `speak()`/`stop()`, a thin wrapper around the Web Speech API, used by `QuadrantPage` and `CompareAxesPage`. |

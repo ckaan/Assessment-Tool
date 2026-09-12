@@ -6,6 +6,7 @@ __pycache__/
 .env
 .venv/
 backend/.venv/
+backend/env/
 *.egg-info/
 
 # Django static/media

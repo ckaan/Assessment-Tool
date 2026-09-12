@@ -147,10 +147,7 @@ REST_FRAMEWORK = {
 
 # -----------------------------------------------------------------------------
 # MongoDB (sidecar mirror for analytics/prototyping)
-# These are read by assessment/mongo.py
+# Actual config lives in assessment/mongo/mongo.py, driven by MONGO_* env vars
+# (see .env) — not by Django settings.
 # -----------------------------------------------------------------------------
-MONGODB_URI = os.environ.get("MONGODB_URI", "mongodb://canassist:change-me@mongo:27017")
-MONGODB_DB = os.environ.get("MONGODB_DB", "canassist")
-# Collection names (override if you want different names)
-MONGODB_COLL_TAKERS = os.environ.get("MONGODB_COLL_TAKERS", "assessment_takers")
 

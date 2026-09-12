@@ -1,24 +1,19 @@
 from __future__ import annotations
-import os
 from typing import Any, Dict
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
-from pymongo import MongoClient
 
 from assessment.models import AssessmentTaker
+from assessment.mongo.mongo import get_client, MONGO_DB, MONGO_COLLECTION
 from assessment.services.calculations import (
     calculate_category_averages,
     calculate_quadrant_coordinates,
 )
 from assessment.services.recommendations import pick_statistical_recommendations
 
-MONGO_URI = os.getenv("MONGO_URI", "mongodb://root:example@mongo:27017/")
-MONGO_DB = os.getenv("MONGO_DB", "assesstakers")
-MONGO_COLLECTION = os.getenv("MONGO_COLLECTION", "submissions")
-
 def _client_and_collection():
-    cli = MongoClient(MONGO_URI)
+    cli = get_client()
     return cli, cli[MONGO_DB][MONGO_COLLECTION]
 
 def _build_doc(taker: AssessmentTaker) -> Dict[str, Any]:

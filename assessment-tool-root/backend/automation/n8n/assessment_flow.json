@@ -1,0 +1,131 @@
+{
+  "id": "likert-assessment-submission",
+  "name": "Likert Assessment Submission",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "likert-submit",
+        "responseMode": "onReceived",
+        "responseData": "{\"status\":\"received\"}",
+        "options": {
+          "allowedOrigins": "*"
+        }
+      },
+      "id": "webhook-likert-submit",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [-200, 0],
+      "webhookId": "likert-submit"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://backend:8000/api/submit/",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {}
+      },
+      "id": "http-submit-assessment",
+      "name": "Submit Assessment",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [40, 0]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=http://backend:8000/api/results/{{ $json.id }}/",
+        "options": {}
+      },
+      "id": "http-get-results",
+      "name": "Get Results",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [280, 0]
+    },
+    {
+      "parameters": {
+        "jsCode": "const item = $input.first();\nreturn [{\n  json: item.json,\n  binary: {\n    overview: {\n      data: item.json.graphs.overview,\n      mimeType: 'image/png',\n      fileName: 'overview.png'\n    }\n  }\n}];"
+      },
+      "id": "code-prepare-attachment",
+      "name": "Prepare Attachment",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [520, 0]
+    },
+    {
+      "parameters": {
+        "fromEmail": "balseven22@gmail.com",
+        "toEmail": "={{ $json.email }}",
+        "subject": "=Your Job Readiness Assessment Results, {{ $json.name }}",
+        "emailFormat": "html",
+        "html": "=<h1>Hi {{ $json.name }},</h1>\n<p>Thanks for completing the UVic Job Readiness assessment. Here is a summary of your results.</p>\n\n<h2>Category Averages</h2>\n<ul>\n{{ Object.entries($json.category_averages).map(([cat, avg]) => `<li>${cat}: ${avg}</li>`).join('\\n') }}\n</ul>\n\n<h2>Recommendations</h2>\n<ul>\n{{ $json.recommendations.map(r => `<li><strong>${r.category}</strong>: ${r.recommendation}</li>`).join('\\n') }}\n</ul>\n\n<h2>Overview</h2>\n<p>Your results graph is attached to this email.</p>\n",
+        "attachments": "overview",
+        "options": {}
+      },
+      "id": "send-email-results",
+      "name": "Send Results Email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [760, 0],
+      "credentials": {
+        "smtp": {
+          "id": null,
+          "name": "Gmail SMTP (balseven22@gmail.com)"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Submit Assessment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Submit Assessment": {
+      "main": [
+        [
+          {
+            "node": "Get Results",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Results": {
+      "main": [
+        [
+          {
+            "node": "Prepare Attachment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Attachment": {
+      "main": [
+        [
+          {
+            "node": "Send Results Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

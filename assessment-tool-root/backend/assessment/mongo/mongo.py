@@ -54,6 +54,10 @@ _CONNECT_KW = dict(
 def _client() -> MongoClient:
     return MongoClient(_build_uri(), **_CONNECT_KW)
 
+def get_client() -> MongoClient:
+    """Public accessor for a configured Mongo client. Caller is responsible for closing it (e.g. via `with`)."""
+    return _client()
+
 def _naive_iso(dt) -> Optional[str]:
     if not dt:
         return None

@@ -153,11 +153,17 @@ These tools provide a responsive and modern UI. HTML handles structure, Tailwind
 
 ### 4.4 Back-End
 
-`Tech: Django, Python, SQL`
+`Tech: Django, Python, SQL; Instead MongoDB used`
 
 Django is a secure, scalable, and developer-friendly Python framework, ideal for building robust web applications. It includes built-in protections such as input validation, unique secret tokens, and secure authentication. Django's ORM safely manages SQL operations, reducing the risk of SQL injection and data leaks. Python enhances development with its simplicity, speed, and wide range of libraries.
 
-### 4.5 Data Protection
+### 4.5 Survey Form
+
+`Tech: TypeScript, React, Vite`
+
+The assessment-taker-facing survey is a separate, standalone application from the organization dashboard, built to collect the 28-question Likert assessment. TypeScript adds type safety on top of React, catching mismatches between the form's data and what the backend expects before they reach production. Vite handles the build and local development server. On submission, the form posts directly to an n8n webhook, which relays the data into the Django backend, triggers the score and recommendation calculations, and sends the results email automatically.
+
+### 4.6 Data Protection
 
 Two items:
 1) Django's built-in security features and ORM will be used to manage data operations safely and prevent common web vulnerabilities.

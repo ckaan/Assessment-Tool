@@ -64,24 +64,6 @@ What every source file in this repo does, and how the pieces connect. Three sub-
 | `mongo_purge.py` | A standalone script (`python mongo_purge.py --months N / --email X / --all`) for deleting old, specific, or all submissions from Mongo. Not a Django management command; run it directly. |
 | `__init__.py` | Empty; marks `mongo` as a package. |
 
-### Misc
-
-| File | What it does |
-|---|---|
-| `templatetags/dict_item.py` | Registers a `dict_item` template filter (`{{ mydict\|dict_item:key }}`), used by the admin templates. |
-| `tests/test_models.py`, `test_serializers.py`, `test_services.py`, `test_validators.py`, `test_views.py` | All currently empty. No tests are written yet. |
-| `migrations/0001_initial.py` | The one and only migration; creates the `AssessmentTaker`/`AssessmentResponse` tables. |
-
-### Deployment
-
-| File | What it does |
-|---|---|
-| `Dockerfile` | Multi-stage build. Stage 1 (`node:18-alpine`) builds the React dashboard; stage 2 (`python:3.12-slim`) installs `requirements.txt`, copies the Django app plus the React build, runs `collectstatic`, and on container start runs `migrate` then `runserver 0.0.0.0:8000`. |
-| `requirements.txt` | Pins Django, DRF, `pydantic` (validators), `matplotlib` (graphs), `pymongo`/`dnspython` (Mongo), `requests` (n8n webhook calls), `gunicorn`, `whitenoise`. |
-| `.dockerignore` | Excludes venvs, `__pycache__`, `*.sqlite3`, `media/`, `staticfiles/` from the Docker build context. |
-| `automation/n8n/assessment_flow.json` | A reference copy of the n8n workflow: Webhook, then Submit Assessment, then Get Results, then Send Results Email. The live, credentialed copy runs inside n8n's own Docker volume, independent of this repo; this file is a backup, and re-importing it would not carry over the live copy's attached SMTP credential. |
-
----
 
 ## `assessment-tool-root/ui/dashboard/`: Org staff dashboard (Create React App)
 
